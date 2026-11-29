@@ -872,6 +872,7 @@ window.SALE_COMPS = [
   {"id":"16323465","town":"Brockton","state":"MA","kind":"house","price":620000,"sqft":1996,"date":"2026-11-25"},
   {"id":"16328445","town":"Brockton","state":"MA","kind":"house","price":460000,"sqft":1332,"date":"2026-11-25"},
   {"id":"16544483","town":"Leominster","state":"MA","kind":"house","price":389900,"sqft":1338,"date":"2026-11-25"},
+  {"id":"16673503","town":"Worcester","state":"MA","kind":"multi","price":520000,"sqft":1907,"date":"2026-11-25"},
   {"id":"16677657","town":"Worcester","state":"MA","kind":"multi","price":599900,"sqft":1890,"date":"2026-11-25"},
   {"id":"187075614","town":"Leominster","state":"MA","kind":"multi","price":430000,"sqft":1560,"date":"2026-11-25"},
   {"id":"206161075","town":"Manchester","state":"NH","kind":"house","price":365000,"sqft":1480,"date":"2026-11-25"},

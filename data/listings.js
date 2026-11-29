@@ -559,7 +559,10 @@ window.SEED_LISTINGS = [
     "priceWas": 699900,
     "priceChangedAt": "2026-11-07T10:00:00Z",
     "sqft": 2047,
-    "yearBuilt": 1920
+    "yearBuilt": 1920,
+    "gone": {
+      "date": "2026-11-29"
+    }
   },
   {
     "id": "ma-lowell-1-3-harrison-pl",
@@ -6534,8 +6537,9 @@ window.SEED_LISTINGS = [
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-10-07",
     "addedAt": "2026-10-07T10:55:37.577Z",
-    "gone": {
-      "date": "2026-11-01"
+    "sold": {
+      "date": "2026-11-25",
+      "price": 520000
     }
   },
   {
@@ -11731,7 +11735,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-05",
     "addedAt": "2026-11-05T10:00:00Z",
     "sqft": 3756,
-    "yearBuilt": 1915
+    "yearBuilt": 1915,
+    "gone": {
+      "date": "2026-11-29"
+    }
   },
   {
     "id": "ma-worcester-17-tampa-st",
@@ -11882,7 +11889,7 @@ window.SEED_LISTINGS = [
     "miles": 38,
     "type": "Three-family",
     "units": 3,
-    "price": 549000,
+    "price": 539000,
     "rent": 6000,
     "url": "https://www.redfin.com/MA/Worcester/31-Euclid-Ave-01610/home/16663582",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Worcester averages, assuming 6 bedrooms split as 2BR + 2BR + 2BR. Taxes and insurance are estimated. Unit count (3) is inferred from 6 beds and 3 baths; the listing page did not show it.",
@@ -11890,7 +11897,9 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-06",
     "addedAt": "2026-11-06T10:00:00Z",
     "sqft": 3840,
-    "yearBuilt": 1920
+    "yearBuilt": 1920,
+    "priceWas": 549000,
+    "priceChangedAt": "2026-11-29T10:00:00Z"
   },
   {
     "id": "nh-dover-55-prospect-st",
@@ -11924,7 +11933,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-06",
     "addedAt": "2026-11-06T10:00:00Z",
     "sqft": 1983,
-    "yearBuilt": 1950
+    "yearBuilt": 1950,
+    "gone": {
+      "date": "2026-11-29"
+    }
   },
   {
     "id": "ma-methuen-66-68-boston-st",
@@ -12805,7 +12817,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1109,
-    "yearBuilt": 1920
+    "yearBuilt": 1920,
+    "gone": {
+      "date": "2026-11-29"
+    }
   },
   {
     "id": "ma-lawrence-90-gilbert-st",
@@ -13203,7 +13218,7 @@ window.SEED_LISTINGS = [
     "miles": 11,
     "type": "Single-family",
     "units": 1,
-    "price": 489900,
+    "price": 479900,
     "rent": 2925,
     "url": "https://www.redfin.com/NH/Nashua/91-Conant-Rd-03062/home/88082947",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Nashua average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
@@ -13211,8 +13226,8 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1908,
     "yearBuilt": 1969,
-    "priceWas": 499900,
-    "priceChangedAt": "2026-11-12T10:00:00Z"
+    "priceWas": 489900,
+    "priceChangedAt": "2026-11-29T10:00:00Z"
   },
   {
     "id": "nh-nashua-1-park-ave",
@@ -14720,7 +14735,10 @@ window.SEED_LISTINGS = [
     "priceWas": 540000,
     "priceChangedAt": "2026-11-10T10:00:00Z",
     "sqft": 2049,
-    "yearBuilt": 1995
+    "yearBuilt": 1995,
+    "gone": {
+      "date": "2026-11-29"
+    }
   },
   {
     "id": "nh-manchester-62-parkview-st",
@@ -15122,14 +15140,16 @@ window.SEED_LISTINGS = [
     "miles": 24,
     "type": "Single-family",
     "units": 1,
-    "price": 479900,
+    "price": 439900,
     "rent": 2650,
     "url": "https://www.redfin.com/NH/Manchester/132-Rhode-Island-Ave-03104/home/96627335",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Manchester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1456,
-    "yearBuilt": 1915
+    "yearBuilt": 1915,
+    "priceWas": 479900,
+    "priceChangedAt": "2026-11-29T10:00:00Z"
   },
   {
     "id": "nh-manchester-141-hoyt-st",
@@ -19968,14 +19988,16 @@ window.SEED_LISTINGS = [
     "miles": 43,
     "type": "Single-family",
     "units": 1,
-    "price": 424900,
+    "price": 414900,
     "rent": 3075,
     "url": "https://www.redfin.com/MA/Brockton/55-Taylor-Ave-02302/home/16316597",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1269,
-    "yearBuilt": 1900
+    "yearBuilt": 1900,
+    "priceWas": 424900,
+    "priceChangedAt": "2026-11-29T10:00:00Z"
   },
   {
     "id": "ma-brockton-526-crescent-st",
@@ -20277,14 +20299,16 @@ window.SEED_LISTINGS = [
     "miles": 43,
     "type": "Single-family",
     "units": 1,
-    "price": 549900,
+    "price": 539900,
     "rent": 3700,
     "url": "https://www.redfin.com/MA/Brockton/142-Short-St-02302/home/16334157",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1336,
-    "yearBuilt": 1964
+    "yearBuilt": 1964,
+    "priceWas": 549900,
+    "priceChangedAt": "2026-11-29T10:00:00Z"
   },
   {
     "id": "ma-brockton-11-montauk-rd",
@@ -20830,7 +20854,7 @@ window.SEED_LISTINGS = [
     "miles": 43,
     "type": "Single-family",
     "units": 1,
-    "price": 335000,
+    "price": 320000,
     "rent": 3075,
     "url": "https://www.redfin.com/MA/Brockton/55-Emory-St-02301/home/16331630",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
@@ -20838,8 +20862,8 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1728,
     "yearBuilt": 1773,
-    "priceWas": 340000,
-    "priceChangedAt": "2026-11-19T10:00:00Z"
+    "priceWas": 335000,
+    "priceChangedAt": "2026-11-29T10:00:00Z"
   },
   {
     "id": "ma-brockton-171-bartlett-st",
@@ -21508,7 +21532,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1848,
-    "yearBuilt": 2020
+    "yearBuilt": 2020,
+    "gone": {
+      "date": "2026-11-29"
+    }
   },
   {
     "id": "nh-rochester-23-high-st",
@@ -21810,7 +21837,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-10",
     "addedAt": "2026-11-10T10:00:00Z",
     "sqft": 1526,
-    "yearBuilt": 1900
+    "yearBuilt": 1900,
+    "gone": {
+      "date": "2026-11-29"
+    }
   },
   {
     "id": "ma-worcester-17-bigelow-st",
@@ -22351,7 +22381,10 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Manchester averages, assuming 4 bedrooms split as 2BR + 2BR. Taxes and insurance are estimated. Unit count (2) is inferred from 4 beds and 2 baths; the listing page did not show it.",
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-11-12",
-    "addedAt": "2026-11-12T10:00:00Z"
+    "addedAt": "2026-11-12T10:00:00Z",
+    "gone": {
+      "date": "2026-11-29"
+    }
   },
   {
     "id": "nh-manchester-360-harvard-st",
@@ -22369,7 +22402,10 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Manchester averages, assuming 6 bedrooms split as 3BR + 3BR. Taxes and insurance are estimated. Unit count (2) is inferred from 6 beds and 2 baths; the listing page did not show it.",
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-11-12",
-    "addedAt": "2026-11-12T10:00:00Z"
+    "addedAt": "2026-11-12T10:00:00Z",
+    "gone": {
+      "date": "2026-11-29"
+    }
   },
   {
     "id": "nh-manchester-118-s-lincoln-st",
@@ -23407,7 +23443,7 @@ window.SEED_LISTINGS = [
     "miles": 43,
     "type": "Three-family",
     "units": 3,
-    "price": 700000,
+    "price": 675000,
     "rent": 6450,
     "url": "https://www.redfin.com/MA/Brockton/25-Snell-St-02301/home/16317250",
     "sqft": 2781,
@@ -23415,7 +23451,9 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Brockton averages, assuming 6 bedrooms split as 2BR + 2BR + 2BR. Taxes and insurance are estimated. Unit count (3) is inferred from 6 beds and 3 baths; the listing page did not show it.",
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-11-13",
-    "addedAt": "2026-11-13T10:00:00Z"
+    "addedAt": "2026-11-13T10:00:00Z",
+    "priceWas": 700000,
+    "priceChangedAt": "2026-11-29T10:00:00Z"
   },
   {
     "id": "ma-brockton-101-auburn-st",
@@ -26028,5 +26066,39 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-28",
     "addedAt": "2026-11-28T10:00:00Z"
+  },
+  {
+    "id": "ma-haverhill-484-washington-st",
+    "address": "484 Washington St",
+    "town": "Haverhill",
+    "state": "MA",
+    "miles": 14,
+    "type": "Single-family",
+    "units": 1,
+    "price": 247500,
+    "rent": 2300,
+    "url": "https://www.redfin.com/MA/Haverhill/484-Washington-St-01832/home/11308924",
+    "sqft": 864,
+    "yearBuilt": 1988,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Haverhill average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-11-29",
+    "addedAt": "2026-11-29T10:00:00Z"
+  },
+  {
+    "id": "ma-worcester-821-grove-street-ter",
+    "address": "821 Grove Street Ter",
+    "town": "Worcester",
+    "state": "MA",
+    "miles": 38,
+    "type": "Single-family",
+    "units": 1,
+    "price": 374900,
+    "rent": 2475,
+    "url": "https://www.redfin.com/MA/Worcester/821-Grove-Street-Ter-01605/home/16666160",
+    "sqft": 1056,
+    "yearBuilt": 1962,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-11-29",
+    "addedAt": "2026-11-29T10:00:00Z"
   }
 ];
