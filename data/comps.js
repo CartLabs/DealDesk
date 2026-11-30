@@ -881,5 +881,6 @@ window.SALE_COMPS = [
   {"id":"88206961","town":"Rochester","state":"NH","kind":"house","price":350000,"sqft":1124,"date":"2026-11-25"},
   {"id":"96566061","town":"Derry","state":"NH","kind":"house","price":540000,"sqft":1799,"date":"2026-11-25"},
   {"id":"96665018","town":"Manchester","state":"NH","kind":"house","price":370000,"sqft":1152,"date":"2026-11-25"},
+  {"id":"11540681","town":"Lynn","state":"MA","kind":"house","price":430000,"sqft":1232,"date":"2026-11-27"},
   {"id":"11643464","town":"Lowell","state":"MA","kind":"multi","price":700000,"sqft":3001,"date":"2026-11-27"}
 ];
