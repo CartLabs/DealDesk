@@ -5144,7 +5144,10 @@ window.SEED_LISTINGS = [
     "priceWas": 525000,
     "priceChangedAt": "2026-10-14T10:00:00Z",
     "sqft": 1728,
-    "yearBuilt": 1900
+    "yearBuilt": 1900,
+    "gone": {
+      "date": "2026-12-05"
+    }
   },
   {
     "id": "nh-manchester-2484-elm-st",
@@ -7177,14 +7180,14 @@ window.SEED_LISTINGS = [
     "miles": 39,
     "type": "Two-family",
     "units": 2,
-    "price": 209400,
+    "price": 209300,
     "rent": 5075,
     "url": "https://www.redfin.com/NH/Boscawen/7-Tremont-St-03303/home/205113635",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Concord averages, assuming 6 bedrooms split as 3BR + 3BR. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-10-10",
     "addedAt": "2026-10-10T12:53:00.858Z",
-    "priceWas": 209500,
-    "priceChangedAt": "2026-12-04T10:00:00Z",
+    "priceWas": 209400,
+    "priceChangedAt": "2026-12-05T10:00:00Z",
     "yearBuilt": 1825
   },
   {
@@ -7557,7 +7560,11 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Lawrence averages, assuming 7 bedrooms split as 3BR + 2BR + 2BR. Taxes and insurance are estimated. Unit count (3) is inferred from 7 beds and 3 baths; the listing page did not show it.",
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-10-14",
-    "addedAt": "2026-10-14T10:00:00Z"
+    "addedAt": "2026-10-14T10:00:00Z",
+    "sold": {
+      "date": "2026-12-03",
+      "price": 774000
+    }
   },
   {
     "id": "ma-lawrence-42-summer-st",
@@ -8031,7 +8038,10 @@ window.SEED_LISTINGS = [
     "priceWas": 699900,
     "priceChangedAt": "2026-11-19T10:00:00Z",
     "sqft": 2708,
-    "yearBuilt": 1900
+    "yearBuilt": 1900,
+    "gone": {
+      "date": "2026-12-05"
+    }
   },
   {
     "id": "nh-manchester-359-pearl-st",
@@ -9044,8 +9054,9 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-10-14",
     "addedAt": "2026-10-14T10:00:00Z",
     "relistedAt": "2026-11-07T10:00:00Z",
-    "gone": {
-      "date": "2026-11-26"
+    "sold": {
+      "date": "2026-12-04",
+      "price": 675000
     }
   },
   {
@@ -9383,7 +9394,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-10-14",
     "addedAt": "2026-10-14T10:00:00Z",
     "sqft": 2254,
-    "yearBuilt": 1920
+    "yearBuilt": 1920,
+    "gone": {
+      "date": "2026-12-05"
+    }
   },
   {
     "id": "ma-lowell-10-rockdale-ave",
@@ -9610,7 +9624,10 @@ window.SEED_LISTINGS = [
     "sqft": 2410,
     "yearBuilt": 1900,
     "priceWas": 540000,
-    "priceChangedAt": "2026-11-13T10:00:00Z"
+    "priceChangedAt": "2026-11-13T10:00:00Z",
+    "gone": {
+      "date": "2026-12-05"
+    }
   },
   {
     "id": "ma-brockton-65-richmond-st",
@@ -11101,8 +11118,9 @@ window.SEED_LISTINGS = [
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-10-29",
     "addedAt": "2026-10-29T10:00:00Z",
-    "gone": {
-      "date": "2026-11-21"
+    "sold": {
+      "date": "2026-12-04",
+      "price": 538000
     }
   },
   {
@@ -12170,7 +12188,10 @@ window.SEED_LISTINGS = [
     "sqft": 1394,
     "yearBuilt": 1900,
     "priceWas": 469969,
-    "priceChangedAt": "2026-11-15T10:00:00Z"
+    "priceChangedAt": "2026-11-15T10:00:00Z",
+    "gone": {
+      "date": "2026-12-05"
+    }
   },
   {
     "id": "ma-lowell-60-columbia-rd",
@@ -13280,8 +13301,9 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Nashua average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
-    "gone": {
-      "date": "2026-11-23"
+    "sold": {
+      "date": "2026-12-01",
+      "price": 495000
     }
   },
   {
@@ -13446,7 +13468,10 @@ window.SEED_LISTINGS = [
     "sqft": 1808,
     "yearBuilt": 1951,
     "priceWas": 469900,
-    "priceChangedAt": "2026-11-12T10:00:00Z"
+    "priceChangedAt": "2026-11-12T10:00:00Z",
+    "gone": {
+      "date": "2026-12-05"
+    }
   },
   {
     "id": "nh-nashua-4-cheyenne-dr",
@@ -13475,14 +13500,16 @@ window.SEED_LISTINGS = [
     "miles": 11,
     "type": "Single-family",
     "units": 1,
-    "price": 445000,
+    "price": 419000,
     "rent": 2925,
     "url": "https://www.redfin.com/NH/Nashua/33-Charlotte-Ave-03064/home/88093319",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Nashua average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 974,
-    "yearBuilt": 1947
+    "yearBuilt": 1947,
+    "priceWas": 445000,
+    "priceChangedAt": "2026-12-05T10:00:00Z"
   },
   {
     "id": "nh-nashua-193-e-dunstable-rd",
@@ -13822,7 +13849,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1395,
-    "yearBuilt": 1900
+    "yearBuilt": 1900,
+    "gone": {
+      "date": "2026-12-05"
+    }
   },
   {
     "id": "ma-haverhill-7-s-green-st",
@@ -14615,7 +14645,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1163,
-    "yearBuilt": 1875
+    "yearBuilt": 1875,
+    "gone": {
+      "date": "2026-12-05"
+    }
   },
   {
     "id": "ma-lynn-30-clifton-ave",
@@ -14808,8 +14841,9 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 3050,
     "yearBuilt": 1928,
-    "gone": {
-      "date": "2026-11-27"
+    "sold": {
+      "date": "2026-12-04",
+      "price": 485000
     }
   },
   {
@@ -15044,7 +15078,7 @@ window.SEED_LISTINGS = [
     "miles": 24,
     "type": "Single-family",
     "units": 1,
-    "price": 344900,
+    "price": 339900,
     "rent": 2175,
     "url": "https://www.redfin.com/NH/Manchester/223-Melrose-St-03109/home/88244428",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Manchester average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
@@ -15052,8 +15086,8 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 864,
     "yearBuilt": 1948,
-    "priceWas": 350000,
-    "priceChangedAt": "2026-11-18T10:00:00Z"
+    "priceWas": 344900,
+    "priceChangedAt": "2026-12-05T10:00:00Z"
   },
   {
     "id": "nh-manchester-663-amory-st",
@@ -15128,7 +15162,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1254,
-    "yearBuilt": 1967
+    "yearBuilt": 1967,
+    "gone": {
+      "date": "2026-12-05"
+    }
   },
   {
     "id": "nh-manchester-108-arizona-st",
@@ -15181,8 +15218,9 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Manchester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
-    "gone": {
-      "date": "2026-11-24"
+    "sold": {
+      "date": "2026-12-04",
+      "price": 410000
     }
   },
   {
@@ -16084,7 +16122,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1004,
-    "yearBuilt": 1952
+    "yearBuilt": 1952,
+    "gone": {
+      "date": "2026-12-05"
+    }
   },
   {
     "id": "ma-leominster-214-grove-ave",
@@ -17025,7 +17066,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1876,
-    "yearBuilt": 1900
+    "yearBuilt": 1900,
+    "gone": {
+      "date": "2026-12-05"
+    }
   },
   {
     "id": "ma-worcester-49-sylvan-st",
@@ -19016,7 +19060,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1549,
-    "yearBuilt": 1925
+    "yearBuilt": 1925,
+    "gone": {
+      "date": "2026-12-05"
+    }
   },
   {
     "id": "ma-worcester-22-new-york-st",
@@ -21346,14 +21393,16 @@ window.SEED_LISTINGS = [
     "miles": 43,
     "type": "Single-family",
     "units": 1,
-    "price": 479000,
+    "price": 449000,
     "rent": 3075,
     "url": "https://www.redfin.com/MA/Brockton/99-Connell-Ave-02302/home/16333526",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 864,
-    "yearBuilt": 1956
+    "yearBuilt": 1956,
+    "priceWas": 479000,
+    "priceChangedAt": "2026-12-05T10:00:00Z"
   },
   {
     "id": "ma-brockton-32-sycamore-ave",
@@ -21657,7 +21706,10 @@ window.SEED_LISTINGS = [
     "sqft": 1900,
     "yearBuilt": 1957,
     "priceWas": 430000,
-    "priceChangedAt": "2026-11-16T10:00:00Z"
+    "priceChangedAt": "2026-11-16T10:00:00Z",
+    "gone": {
+      "date": "2026-12-05"
+    }
   },
   {
     "id": "nh-rochester-32-pine-st",
@@ -22445,7 +22497,11 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1945,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Nashua average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-12",
-    "addedAt": "2026-11-12T10:00:00Z"
+    "addedAt": "2026-11-12T10:00:00Z",
+    "sold": {
+      "date": "2026-12-04",
+      "price": 420000
+    }
   },
   {
     "id": "nh-nashua-4-prescott-st",
@@ -22611,7 +22667,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1968,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Merrimack average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-12",
-    "addedAt": "2026-11-12T10:00:00Z"
+    "addedAt": "2026-11-12T10:00:00Z",
+    "gone": {
+      "date": "2026-12-05"
+    }
   },
   {
     "id": "nh-merrimack-1-cobblestone-pl",
@@ -23139,7 +23198,7 @@ window.SEED_LISTINGS = [
     "miles": 38,
     "type": "Single-family",
     "units": 1,
-    "price": 370000,
+    "price": 365000,
     "rent": 2475,
     "url": "https://www.redfin.com/MA/Worcester/6-Ellestuen-Rd-01606/home/16667100",
     "sqft": 1044,
@@ -23147,8 +23206,8 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-12",
     "addedAt": "2026-11-12T10:00:00Z",
-    "priceWas": 385000,
-    "priceChangedAt": "2026-11-20T10:00:00Z"
+    "priceWas": 370000,
+    "priceChangedAt": "2026-12-05T10:00:00Z"
   },
   {
     "id": "ma-worcester-37-moreland-green-dr",
@@ -23576,7 +23635,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 2023,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-13",
-    "addedAt": "2026-11-13T10:00:00Z"
+    "addedAt": "2026-11-13T10:00:00Z",
+    "gone": {
+      "date": "2026-12-05"
+    }
   },
   {
     "id": "ma-worcester-152-stafford-st",
@@ -24125,7 +24187,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 2013,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Fitchburg average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-14",
-    "addedAt": "2026-11-14T10:00:00Z"
+    "addedAt": "2026-11-14T10:00:00Z",
+    "gone": {
+      "date": "2026-12-05"
+    }
   },
   {
     "id": "ma-worcester-27-woodbine-st",
@@ -26198,14 +26263,16 @@ window.SEED_LISTINGS = [
     "miles": 24,
     "type": "Single-family",
     "units": 1,
-    "price": 399900,
+    "price": 394900,
     "rent": 2175,
     "url": "https://www.redfin.com/NH/Manchester/19-Westminster-St-03103/home/108658917",
     "sqft": 1968,
     "yearBuilt": 1959,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Manchester average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-26",
-    "addedAt": "2026-11-26T10:00:00Z"
+    "addedAt": "2026-11-26T10:00:00Z",
+    "priceWas": 399900,
+    "priceChangedAt": "2026-12-05T10:00:00Z"
   },
   {
     "id": "ma-leominster-23-high-st",
@@ -27717,5 +27784,56 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Rochester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-12-04",
     "addedAt": "2026-12-04T10:00:00Z"
+  },
+  {
+    "id": "nh-nashua-10-woodbury-dr",
+    "address": "10 Woodbury Dr",
+    "town": "Nashua",
+    "state": "NH",
+    "miles": 11,
+    "type": "Single-family",
+    "units": 1,
+    "price": 459900,
+    "rent": 3500,
+    "url": "https://www.redfin.com/NH/Nashua/10-Woodbury-Dr-03062/home/88090431",
+    "sqft": 1488,
+    "yearBuilt": 1971,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Nashua average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-05",
+    "addedAt": "2026-12-05T10:00:00Z"
+  },
+  {
+    "id": "nh-dover-6-wallingford-st",
+    "address": "6 Wallingford St",
+    "town": "Dover",
+    "state": "NH",
+    "miles": 42,
+    "type": "Single-family",
+    "units": 1,
+    "price": 515000,
+    "rent": 3000,
+    "url": "https://www.redfin.com/NH/Dover/6-Wallingford-St-03820/home/88161951",
+    "sqft": 1300,
+    "yearBuilt": 1921,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Dover average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-05",
+    "addedAt": "2026-12-05T10:00:00Z"
+  },
+  {
+    "id": "ma-brockton-98-christopher-rd",
+    "address": "98 Christopher Rd",
+    "town": "Brockton",
+    "state": "MA",
+    "miles": 43,
+    "type": "Single-family",
+    "units": 1,
+    "price": 399900,
+    "rent": 3075,
+    "url": "https://www.redfin.com/MA/Brockton/98-Christopher-Rd-02302/home/16328141",
+    "sqft": 1200,
+    "yearBuilt": 1960,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-05",
+    "addedAt": "2026-12-05T10:00:00Z"
   }
 ];
