@@ -2264,7 +2264,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-10-02",
     "addedAt": "2026-10-03T02:45:00Z",
     "sqft": 3280,
-    "yearBuilt": 1900
+    "yearBuilt": 1900,
+    "gone": {
+      "date": "2026-12-07"
+    }
   },
   {
     "id": "ma-leominster-10-green-st",
@@ -7011,7 +7014,10 @@ window.SEED_LISTINGS = [
     "priceWas": 799000,
     "priceChangedAt": "2026-10-14T10:00:00Z",
     "sqft": 3210,
-    "yearBuilt": 1910
+    "yearBuilt": 1910,
+    "gone": {
+      "date": "2026-12-07"
+    }
   },
   {
     "id": "ma-worcester-6-buffum-st",
@@ -8929,8 +8935,9 @@ window.SEED_LISTINGS = [
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-10-14",
     "addedAt": "2026-10-14T10:00:00Z",
-    "gone": {
-      "date": "2026-10-31"
+    "sold": {
+      "date": "2026-12-04",
+      "price": 700000
     }
   },
   {
@@ -9358,7 +9365,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-10-14",
     "addedAt": "2026-10-14T10:00:00Z",
     "sqft": 1678,
-    "yearBuilt": 1902
+    "yearBuilt": 1902,
+    "gone": {
+      "date": "2026-12-07"
+    }
   },
   {
     "id": "nh-rochester-352-portland-st",
@@ -10680,15 +10690,15 @@ window.SEED_LISTINGS = [
     "miles": 38,
     "type": "Three-family",
     "units": 3,
-    "price": 645000,
+    "price": 640000,
     "rent": 6000,
     "url": "https://www.redfin.com/MA/Worcester/130-Canterbury-St-01603/home/16655690",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Worcester averages, assuming 6 bedrooms split as 2BR + 2BR + 2BR. Taxes and insurance are estimated. Unit count (3) is inferred from 6 beds and 4 baths; the listing page did not show it.",
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-10-26",
     "addedAt": "2026-10-26T10:00:00Z",
-    "priceWas": 650000,
-    "priceChangedAt": "2026-12-01T10:00:00Z",
+    "priceWas": 645000,
+    "priceChangedAt": "2026-12-07T10:00:00Z",
     "sqft": 3035,
     "yearBuilt": 1900
   },
@@ -11283,7 +11293,7 @@ window.SEED_LISTINGS = [
     "miles": 38,
     "type": "Three-family",
     "units": 3,
-    "price": 677600,
+    "price": 598800,
     "rent": 6750,
     "url": "https://www.redfin.com/MA/Worcester/6-Lucian-St-01603/home/16650893",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Worcester averages, assuming 9 bedrooms split as 3BR + 3BR + 3BR. Taxes and insurance are estimated. Unit count (3) is inferred from 9 beds and 3 baths; the listing page did not show it.",
@@ -11292,8 +11302,8 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-01T10:00:00Z",
     "sqft": 4368,
     "yearBuilt": 1920,
-    "priceWas": 699000,
-    "priceChangedAt": "2026-11-16T10:00:00Z"
+    "priceWas": 677600,
+    "priceChangedAt": "2026-12-07T10:00:00Z"
   },
   {
     "id": "ma-fitchburg-30-34-pleasant-st",
@@ -11810,7 +11820,7 @@ window.SEED_LISTINGS = [
     "miles": 38,
     "type": "Three-family",
     "units": 3,
-    "price": 478800,
+    "price": 442700,
     "rent": 6000,
     "url": "https://www.redfin.com/MA/Worcester/27-Cambridge-St-01603/home/16649951",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Worcester averages, assuming 6 bedrooms split as 2BR + 2BR + 2BR. Taxes and insurance are estimated. Unit count (3) is inferred from 6 beds and 3 baths; the listing page did not show it.",
@@ -11819,8 +11829,8 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-05T10:00:00Z",
     "sqft": 2845,
     "yearBuilt": 1890,
-    "priceWas": 499000,
-    "priceChangedAt": "2026-11-16T10:00:00Z"
+    "priceWas": 478800,
+    "priceChangedAt": "2026-12-07T10:00:00Z"
   },
   {
     "id": "ma-worcester-3-ives-st",
@@ -12510,7 +12520,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1534,
-    "yearBuilt": 1900
+    "yearBuilt": 1900,
+    "gone": {
+      "date": "2026-12-07"
+    }
   },
   {
     "id": "ma-lowell-35-farmland-rd",
@@ -13036,7 +13049,10 @@ window.SEED_LISTINGS = [
     "sqft": 1536,
     "yearBuilt": 1962,
     "priceWas": 510000,
-    "priceChangedAt": "2026-11-18T10:00:00Z"
+    "priceChangedAt": "2026-11-18T10:00:00Z",
+    "gone": {
+      "date": "2026-12-07"
+    }
   },
   {
     "id": "nh-nashua-35-sioux-ave",
@@ -15777,7 +15793,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1007,
-    "yearBuilt": 1952
+    "yearBuilt": 1952,
+    "gone": {
+      "date": "2026-12-07"
+    }
   },
   {
     "id": "ma-leominster-1012-main-st",
@@ -16940,7 +16959,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1085,
-    "yearBuilt": 1910
+    "yearBuilt": 1910,
+    "gone": {
+      "date": "2026-12-07"
+    }
   },
   {
     "id": "ma-worcester-14-reeves-st",
@@ -17420,7 +17442,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 2000,
-    "yearBuilt": 1985
+    "yearBuilt": 1985,
+    "gone": {
+      "date": "2026-12-07"
+    }
   },
   {
     "id": "ma-worcester-130-ledgecrest-dr",
@@ -17981,7 +18006,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 2073,
-    "yearBuilt": 2022
+    "yearBuilt": 2022,
+    "gone": {
+      "date": "2026-12-07"
+    }
   },
   {
     "id": "ma-worcester-11-timrod-dr",
@@ -21389,7 +21417,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1412,
-    "yearBuilt": 1973
+    "yearBuilt": 1973,
+    "gone": {
+      "date": "2026-12-07"
+    }
   },
   {
     "id": "ma-brockton-28-delmar-rd",
@@ -23283,7 +23314,7 @@ window.SEED_LISTINGS = [
     "miles": 39,
     "type": "Single-family",
     "units": 1,
-    "price": 499000,
+    "price": 483900,
     "rent": 3350,
     "url": "https://www.redfin.com/NH/Penacook/35-Summer-St-03303/home/88313725",
     "sqft": 2051,
@@ -23291,8 +23322,8 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Concord average for a 5-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-12",
     "addedAt": "2026-11-12T10:00:00Z",
-    "priceWas": 519900,
-    "priceChangedAt": "2026-11-17T10:00:00Z"
+    "priceWas": 499000,
+    "priceChangedAt": "2026-12-07T10:00:00Z"
   },
   {
     "id": "nh-dover-128-court-st",
@@ -24492,7 +24523,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1920,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Haverhill average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-17",
-    "addedAt": "2026-11-17T10:00:00Z"
+    "addedAt": "2026-11-17T10:00:00Z",
+    "gone": {
+      "date": "2026-12-07"
+    }
   },
   {
     "id": "ma-fitchburg-9-cross-st",
@@ -24560,7 +24594,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1950,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Concord average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-17",
-    "addedAt": "2026-11-17T10:00:00Z"
+    "addedAt": "2026-11-17T10:00:00Z",
+    "gone": {
+      "date": "2026-12-07"
+    }
   },
   {
     "id": "nh-nashua-5-bedford-st",
@@ -25292,7 +25329,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1991,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Derry average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-20",
-    "addedAt": "2026-11-20T10:00:00Z"
+    "addedAt": "2026-11-20T10:00:00Z",
+    "gone": {
+      "date": "2026-12-07"
+    }
   },
   {
     "id": "nh-merrimack-18-turkey-hill-rd",
@@ -25607,7 +25647,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1890,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Lynn average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-21",
-    "addedAt": "2026-11-21T10:00:00Z"
+    "addedAt": "2026-11-21T10:00:00Z",
+    "gone": {
+      "date": "2026-12-07"
+    }
   },
   {
     "id": "ma-lynn-15-park-rd",
@@ -27794,14 +27837,16 @@ window.SEED_LISTINGS = [
     "miles": 43,
     "type": "Single-family",
     "units": 1,
-    "price": 545000,
+    "price": 519000,
     "rent": 3075,
     "url": "https://www.redfin.com/MA/Brockton/54-Kurland-Ave-02301/home/16327472",
     "sqft": 1807,
     "yearBuilt": 1964,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-12-04",
-    "addedAt": "2026-12-04T10:00:00Z"
+    "addedAt": "2026-12-04T10:00:00Z",
+    "priceWas": 545000,
+    "priceChangedAt": "2026-12-07T10:00:00Z"
   },
   {
     "id": "nh-rochester-275-walnut-st",
@@ -27904,5 +27949,23 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-12-06",
     "addedAt": "2026-12-06T10:00:00Z"
+  },
+  {
+    "id": "ma-lynn-316-b-essex-st",
+    "address": "316-B Essex St",
+    "town": "Lynn",
+    "state": "MA",
+    "miles": 23,
+    "type": "Two-family",
+    "units": 2,
+    "price": 690000,
+    "rent": 4800,
+    "url": "https://www.redfin.com/MA/Lynn/316-Essex-St-01902/home/11325296",
+    "sqft": 2140,
+    "yearBuilt": 1900,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Lynn averages, assuming 4 bedrooms split as 2BR + 2BR. Taxes and insurance are estimated. Unit count (2) is inferred from 4 beds and 2 baths; the listing page did not show it.",
+    "unitsInferred": true,
+    "source": "Redfin, pulled 2026-12-07",
+    "addedAt": "2026-12-07T10:00:00Z"
   }
 ];

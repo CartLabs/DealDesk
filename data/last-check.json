@@ -1,6 +1,6 @@
 {
- "date": "2026-12-06",
- "ranAt": "2026-12-06T10:05:04.896Z",
+ "date": "2026-12-07",
+ "ranAt": "2026-12-07T10:05:04.621Z",
  "status": "ok",
  "problem": null,
  "towns": [
@@ -49,8 +49,8 @@
      "via": "region page"
     },
     "sold": {
-     "rows": 69,
-     "kept": 28
+     "rows": 70,
+     "kept": 29
     }
    }
   },
@@ -63,18 +63,18 @@
     "via": "region page"
    },
    "sold": {
-    "rows": 26,
-    "kept": 7
+    "rows": 27,
+    "kept": 8
    },
    "houses": {
     "forSale": {
-     "rows": 11,
-     "kept": 6,
+     "rows": 10,
+     "kept": 5,
      "capped": false,
      "via": "region page"
     },
     "sold": {
-     "rows": 17,
+     "rows": 16,
      "kept": 6
     }
    }
@@ -99,8 +99,8 @@
      "via": "region address"
     },
     "sold": {
-     "rows": 78,
-     "kept": 24
+     "rows": 80,
+     "kept": 26
     }
    }
   },
@@ -174,7 +174,7 @@
      "kept": 7,
      "capped": false,
      "via": "town box",
-     "boxRows": 95
+     "boxRows": 94
     },
     "sold": {
      "rows": 29,
@@ -185,13 +185,13 @@
   {
    "town": "Lynn|MA",
    "forSale": {
-    "rows": 32,
-    "kept": 2,
+    "rows": 33,
+    "kept": 3,
     "capped": false,
     "via": "region address"
    },
    "sold": {
-    "rows": 36,
+    "rows": 37,
     "kept": 3
    },
    "houses": {
@@ -202,27 +202,27 @@
      "via": "region address"
     },
     "sold": {
-     "rows": 86,
-     "kept": 23
+     "rows": 87,
+     "kept": 24
     }
    }
   },
   {
    "town": "Manchester|NH",
    "forSale": {
-    "rows": 45,
-    "kept": 28,
+    "rows": 44,
+    "kept": 27,
     "capped": false,
     "via": "region address"
    },
    "sold": {
-    "rows": 60,
+    "rows": 59,
     "kept": 14
    },
    "houses": {
     "forSale": {
      "rows": 59,
-     "kept": 34,
+     "kept": 33,
      "capped": false,
      "via": "region address"
     },
@@ -285,24 +285,24 @@
   {
    "town": "Worcester|MA",
    "forSale": {
-    "rows": 101,
+    "rows": 102,
     "kept": 50,
     "capped": false,
     "via": "region address"
    },
    "sold": {
-    "rows": 121,
-    "kept": 18
+    "rows": 123,
+    "kept": 19
    },
    "houses": {
     "forSale": {
-     "rows": 171,
-     "kept": 123,
+     "rows": 168,
+     "kept": 120,
      "capped": false,
      "via": "region address"
     },
     "sold": {
-     "rows": 221,
+     "rows": 218,
      "kept": 50
     }
    }
@@ -346,14 +346,14 @@
    },
    "houses": {
     "forSale": {
-     "rows": 42,
+     "rows": 41,
      "kept": 13,
      "capped": false,
      "via": "region address"
     },
     "sold": {
      "rows": 54,
-     "kept": 12
+     "kept": 13
     }
    }
   },
@@ -371,13 +371,13 @@
    },
    "houses": {
     "forSale": {
-     "rows": 117,
-     "kept": 73,
+     "rows": 115,
+     "kept": 72,
      "capped": false,
      "via": "region address"
     },
     "sold": {
-     "rows": 141,
+     "rows": 139,
      "kept": 24
     }
    }
@@ -385,13 +385,13 @@
   {
    "town": "Rochester|NH",
    "forSale": {
-    "rows": 10,
+    "rows": 11,
     "kept": 7,
     "capped": false,
     "via": "region address"
    },
    "sold": {
-    "rows": 11,
+    "rows": 12,
     "kept": 1
    },
    "houses": {
@@ -409,14 +409,14 @@
   }
  ],
  "report": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "townsPulled": [
    "Lowell, MA (19)",
    "Lowell, MA single-family (28)",
    "Methuen, MA (1)",
    "Methuen, MA single-family (16)",
    "Lawrence, MA (5)",
-   "Lawrence, MA single-family (6)",
+   "Lawrence, MA single-family (5)",
    "Nashua, NH (6)",
    "Nashua, NH single-family (20)",
    "Haverhill, MA (6)",
@@ -425,247 +425,329 @@
    "Derry, NH single-family (12)",
    "Merrimack, NH (0)",
    "Merrimack, NH single-family (7)",
-   "Lynn, MA (2)",
+   "Lynn, MA (3)",
    "Lynn, MA single-family (25)",
-   "Manchester, NH (28)",
-   "Manchester, NH single-family (34)",
+   "Manchester, NH (27)",
+   "Manchester, NH single-family (33)",
    "Leominster, MA (13)",
    "Leominster, MA single-family (28)",
    "Fitchburg, MA (39)",
    "Fitchburg, MA single-family (38)",
    "Worcester, MA (50)",
-   "Worcester, MA single-family (123)",
+   "Worcester, MA single-family (120)",
    "Concord, NH (3)",
    "Concord, NH single-family (21)",
    "Dover, NH (3)",
    "Dover, NH single-family (13)",
    "Brockton, MA (10)",
-   "Brockton, MA single-family (73)",
+   "Brockton, MA single-family (72)",
    "Rochester, NH (7)",
    "Rochester, NH single-family (23)"
   ],
   "townsFailed": [],
-  "added": 2,
+  "added": 1,
   "newMatches": [],
   "flipCandidates": [
    {
-    "id": "ma-worcester-5-mohawk-ave",
-    "address": "5 Mohawk Ave",
+    "id": "ma-worcester-6-lucian",
+    "address": "6 Lucian",
     "town": "Worcester",
     "state": "MA",
     "miles": 38,
-    "units": 1,
-    "price": 199000,
-    "rent": 2475,
+    "units": 3,
+    "price": 598800,
+    "rent": 6750,
     "verdict": "Pass",
-    "maxOffer": 174000,
-    "url": "https://www.redfin.com/MA/Worcester/5-Mohawk-Ave-01603/home/16650056",
+    "maxOffer": 489000,
+    "url": "https://www.redfin.com/MA/Worcester/6-Lucian-St-01603/home/16650893",
     "best": "Flip",
-    "arv": 365000,
-    "arvFrom": "116 sales",
-    "maxRehab": 58000
+    "arv": 1089000,
+    "arvFrom": "51 sales",
+    "maxRehab": 259000
    }
   ],
   "priceChanges": [
    {
-    "id": "ma-lynn-21-rand-st-21",
-    "address": "21 Rand St #21",
-    "town": "Lynn",
+    "id": "ma-worcester-27-cambridge",
+    "address": "27 Cambridge",
+    "town": "Worcester",
     "state": "MA",
-    "miles": 23,
-    "units": 1,
-    "price": 479000,
-    "rent": 3300,
+    "miles": 38,
+    "units": 3,
+    "price": 442700,
+    "rent": 6000,
+    "verdict": "Negotiate",
+    "maxOffer": 427000,
+    "url": "https://www.redfin.com/MA/Worcester/27-Cambridge-St-01603/home/16649951",
+    "from": 478800,
+    "verdictWas": "Pass",
+    "nowMatches": true
+   },
+   {
+    "id": "ma-worcester-6-lucian",
+    "address": "6 Lucian",
+    "town": "Worcester",
+    "state": "MA",
+    "miles": 38,
+    "units": 3,
+    "price": 598800,
+    "rent": 6750,
     "verdict": "Pass",
-    "maxOffer": 245000,
-    "url": "https://www.redfin.com/MA/Lynn/21-Rand-St-01904/unit-21/home/179755312",
+    "maxOffer": 489000,
+    "url": "https://www.redfin.com/MA/Worcester/6-Lucian-St-01603/home/16650893",
+    "from": 677600,
+    "verdictWas": "Pass",
+    "nowMatches": false
+   },
+   {
+    "id": "ma-worcester-130-canterbury-st",
+    "address": "130 Canterbury St",
+    "town": "Worcester",
+    "state": "MA",
+    "miles": 38,
+    "units": 3,
+    "price": 640000,
+    "rent": 6000,
+    "verdict": "Pass",
+    "maxOffer": 427000,
+    "url": "https://www.redfin.com/MA/Worcester/130-Canterbury-St-01603/home/16655690",
+    "from": 645000,
+    "verdictWas": "Pass",
+    "nowMatches": false
+   },
+   {
+    "id": "nh-concord-35-summer-st",
+    "address": "35 Summer St",
+    "town": "Concord",
+    "state": "NH",
+    "miles": 39,
+    "units": 1,
+    "price": 483900,
+    "rent": 3350,
+    "verdict": "Pass",
+    "maxOffer": 233000,
+    "url": "https://www.redfin.com/NH/Penacook/35-Summer-St-03303/home/88313725",
     "from": 499000,
     "verdictWas": "Pass",
     "nowMatches": false
    },
    {
-    "id": "nh-manchester-331-spruce-st",
-    "address": "331 Spruce St",
-    "town": "Manchester",
-    "state": "NH",
-    "miles": 24,
-    "units": 2,
-    "price": 575000,
-    "rent": 4375,
-    "verdict": "Pass",
-    "maxOffer": 293000,
-    "url": "https://www.redfin.com/NH/Manchester/331-Spruce-St-03103/home/96677476",
-    "from": 599900,
-    "verdictWas": "Pass",
-    "nowMatches": false
-   },
-   {
-    "id": "ma-worcester-103-commonwealth-ave",
-    "address": "103 Commonwealth Ave",
-    "town": "Worcester",
-    "state": "MA",
-    "miles": 38,
-    "units": 1,
-    "price": 495900,
-    "rent": 2475,
-    "verdict": "Pass",
-    "maxOffer": 174000,
-    "url": "https://www.redfin.com/MA/Worcester/103-Commonwealth-Ave-01604/home/69071060",
-    "from": 509900,
-    "verdictWas": "Pass",
-    "nowMatches": false
-   },
-   {
-    "id": "ma-brockton-1452-main-st",
-    "address": "1452 Main St",
+    "id": "ma-brockton-54-kurland-ave",
+    "address": "54 Kurland Ave",
     "town": "Brockton",
     "state": "MA",
     "miles": 43,
     "units": 1,
-    "price": 230000,
-    "rent": 3700,
-    "verdict": "Buy box",
-    "maxOffer": 279000,
-    "url": "https://www.redfin.com/MA/Brockton/1452-Main-St-02301/home/16321158",
-    "from": 333000,
-    "verdictWas": "Pass",
-    "nowMatches": true
-   },
-   {
-    "id": "nh-rochester-50-olde-farm-ln",
-    "address": "50 Olde Farm Ln",
-    "town": "Rochester",
-    "state": "NH",
-    "miles": 47,
-    "units": 1,
-    "price": 299000,
-    "rent": 2850,
+    "price": 519000,
+    "rent": 3075,
     "verdict": "Pass",
-    "maxOffer": 193000,
-    "url": "https://www.redfin.com/NH/Rochester/50-Olde-Farm-Ln-03867/home/108637608",
-    "from": 317000,
+    "maxOffer": 225000,
+    "url": "https://www.redfin.com/MA/Brockton/54-Kurland-Ave-02301/home/16327472",
+    "from": 545000,
     "verdictWas": "Pass",
     "nowMatches": false
    }
   ],
-  "sold": [],
+  "sold": [
+   {
+    "id": "ma-worcester-104-sterling-st",
+    "address": "104 Sterling St",
+    "town": "Worcester",
+    "state": "MA",
+    "miles": 38,
+    "units": 3,
+    "price": 724900,
+    "rent": 6750,
+    "verdict": "Pass",
+    "maxOffer": 489000,
+    "url": "https://www.redfin.com/MA/Worcester/104-Sterling-St-01610/home/16676594",
+    "soldPrice": 700000,
+    "soldDate": "2026-12-04",
+    "priceJustPublished": false
+   }
+  ],
   "gone": [
    {
-    "id": "ma-lowell-45-barrington-st",
-    "address": "45 Barrington St",
+    "id": "ma-leominster-234-main-st",
+    "address": "234 Main St",
+    "town": "Leominster",
+    "state": "MA",
+    "miles": 25,
+    "units": 3,
+    "price": 699900,
+    "rent": 5550,
+    "verdict": "Pass",
+    "maxOffer": 390000,
+    "url": "https://www.redfin.com/MA/Leominster/234-Main-St-01453/home/16535097"
+   },
+   {
+    "id": "ma-worcester-31-esther-st",
+    "address": "31 Esther St",
+    "town": "Worcester",
+    "state": "MA",
+    "miles": 38,
+    "units": 3,
+    "price": 679000,
+    "rent": 6000,
+    "verdict": "Pass",
+    "maxOffer": 427000,
+    "url": "https://www.redfin.com/MA/Worcester/31-Esther-St-01607/home/16677124"
+   },
+   {
+    "id": "nh-rochester-18-morton-ave",
+    "address": "18 Morton Ave",
+    "town": "Rochester",
+    "state": "NH",
+    "miles": 47,
+    "units": 2,
+    "price": 340000,
+    "rent": 3600,
+    "verdict": "Pass",
+    "maxOffer": 231000,
+    "url": "https://www.redfin.com/NH/Rochester/18-Morton-Ave-03867/home/108641337"
+   },
+   {
+    "id": "ma-lowell-37-barclay-st",
+    "address": "37 Barclay St",
     "town": "Lowell",
     "state": "MA",
     "miles": 3,
     "units": 1,
-    "price": 399900,
+    "price": 459999,
     "rent": 2700,
     "verdict": "Pass",
     "maxOffer": 193000,
-    "url": "https://www.redfin.com/MA/Lowell/45-Barrington-St-01852/home/11651435"
+    "url": "https://www.redfin.com/MA/Lowell/37-Barclay-St-01851/home/11628875"
    },
    {
-    "id": "ma-haverhill-45-agawam-ave",
-    "address": "45 Agawam Ave",
-    "town": "Haverhill",
-    "state": "MA",
-    "miles": 14,
-    "units": 1,
-    "price": 534900,
-    "rent": 2750,
-    "verdict": "Pass",
-    "maxOffer": 197000,
-    "url": "https://www.redfin.com/MA/Haverhill/45-Agawam-Ave-01835/home/11335830"
-   },
-   {
-    "id": "nh-manchester-421-proctor-rd",
-    "address": "421 Proctor Rd",
-    "town": "Manchester",
+    "id": "nh-nashua-29-w-hobart-st",
+    "address": "29 W Hobart St",
+    "town": "Nashua",
     "state": "NH",
-    "miles": 24,
+    "miles": 11,
     "units": 1,
-    "price": 399000,
-    "rent": 2650,
+    "price": 499000,
+    "rent": 3500,
     "verdict": "Pass",
-    "maxOffer": 177000,
-    "url": "https://www.redfin.com/NH/Manchester/421-Proctor-Rd-03109/home/88244608"
+    "maxOffer": 245000,
+    "url": "https://www.redfin.com/NH/Nashua/29-W-Hobart-St-03060/home/88088017"
    },
    {
-    "id": "nh-manchester-158-maurice-st",
-    "address": "158 Maurice St",
-    "town": "Manchester",
-    "state": "NH",
-    "miles": 24,
-    "units": 1,
-    "price": 450000,
-    "rent": 2900,
-    "verdict": "Pass",
-    "maxOffer": 197000,
-    "url": "https://www.redfin.com/NH/Manchester/158-Maurice-St-03103/home/88247754"
-   },
-   {
-    "id": "ma-leominster-56-valleyview-rd",
-    "address": "56 Valleyview Rd",
+    "id": "ma-leominster-562-union-st",
+    "address": "562 Union St",
     "town": "Leominster",
     "state": "MA",
     "miles": 25,
     "units": 1,
-    "price": 459900,
-    "rent": 2425,
+    "price": 364900,
+    "rent": 2025,
     "verdict": "Pass",
-    "maxOffer": 170000,
-    "url": "https://www.redfin.com/MA/Leominster/56-Valleyview-Rd-01453/home/16540679"
+    "maxOffer": 135000,
+    "url": "https://www.redfin.com/MA/Leominster/562-Union-St-01453/home/16540630"
    },
    {
-    "id": "ma-fitchburg-279-pearl-st",
-    "address": "279 Pearl St",
+    "id": "ma-fitchburg-107-townsend",
+    "address": "107 Townsend",
     "town": "Fitchburg",
     "state": "MA",
     "miles": 26,
     "units": 1,
-    "price": 355000,
-    "rent": 2650,
+    "price": 409900,
+    "rent": 2200,
     "verdict": "Pass",
-    "maxOffer": 189000,
-    "url": "https://www.redfin.com/MA/Fitchburg/279-Pearl-St-01420/home/146083229"
+    "maxOffer": 150000,
+    "url": "https://www.redfin.com/MA/Fitchburg/107-Townsend-St-01420/home/16503207"
    },
    {
-    "id": "ma-worcester-130-ledgecrest-dr",
-    "address": "130 Ledgecrest Dr",
+    "id": "ma-worcester-4-b-rural-st",
+    "address": "4-B Rural St",
     "town": "Worcester",
     "state": "MA",
     "miles": 38,
     "units": 1,
-    "price": 430000,
+    "price": 459900,
+    "rent": 2200,
+    "verdict": "Pass",
+    "maxOffer": 150000,
+    "url": "https://www.redfin.com/MA/Worcester/4B-Rural-St-01604/home/22047655"
+   },
+   {
+    "id": "ma-worcester-10-de-marco-ter-unit-a",
+    "address": "10 De Marco Ter Unit A",
+    "town": "Worcester",
+    "state": "MA",
+    "miles": 38,
+    "units": 1,
+    "price": 525000,
     "rent": 2475,
     "verdict": "Pass",
     "maxOffer": 174000,
-    "url": "https://www.redfin.com/MA/Worcester/130-Ledgecrest-Dr-01603/home/16680085"
+    "url": "https://www.redfin.com/MA/Worcester/10-De-Marco-Ter-01604/unit-A/home/206197879"
    },
    {
-    "id": "nh-concord-234-corn-hill-rd",
-    "address": "234 Corn Hill Rd",
+    "id": "ma-brockton-54-carter-st",
+    "address": "54 Carter St",
+    "town": "Brockton",
+    "state": "MA",
+    "miles": 43,
+    "units": 1,
+    "price": 449899,
+    "rent": 3700,
+    "verdict": "Pass",
+    "maxOffer": 279000,
+    "url": "https://www.redfin.com/MA/Brockton/54-Carter-St-02302/home/16333174"
+   },
+   {
+    "id": "ma-haverhill-30-alton-ave",
+    "address": "30 Alton Ave",
+    "town": "Haverhill",
+    "state": "MA",
+    "miles": 14,
+    "units": 1,
+    "price": 529000,
+    "rent": 2300,
+    "verdict": "Pass",
+    "maxOffer": 159000,
+    "url": "https://www.redfin.com/MA/Haverhill/30-Alton-Ave-01835/home/11332868"
+   },
+   {
+    "id": "nh-concord-56-w-parish-rd",
+    "address": "56 W Parish Rd",
     "town": "Concord",
     "state": "NH",
     "miles": 39,
     "units": 1,
-    "price": 499900,
+    "price": 439900,
     "rent": 2800,
     "verdict": "Pass",
     "maxOffer": 189000,
-    "url": "https://www.redfin.com/NH/Boscawen/234-Corn-Hill-Rd-03303/home/88129281"
+    "url": "https://www.redfin.com/NH/Concord/56-W-Parish-Rd-03303/home/85404321"
    },
    {
-    "id": "ma-lawrence-301-salem-st",
-    "address": "301 Salem St",
-    "town": "Lawrence",
-    "state": "MA",
-    "miles": 8,
+    "id": "nh-derry-9-beacon-hill-rd",
+    "address": "9 Beacon Hill Rd",
+    "town": "Derry",
+    "state": "NH",
+    "miles": 15,
     "units": 1,
-    "price": 550000,
-    "rent": 3400,
+    "price": 455000,
+    "rent": 3700,
     "verdict": "Pass",
-    "maxOffer": 253000,
-    "url": "https://www.redfin.com/MA/Lawrence/301-Salem-St-01843/home/11319983"
+    "maxOffer": 261000,
+    "url": "https://www.redfin.com/NH/Derry/9-Beacon-Hill-Rd-03038/home/88320292"
+   },
+   {
+    "id": "ma-lynn-294-eastern-ave",
+    "address": "294 Eastern Ave",
+    "town": "Lynn",
+    "state": "MA",
+    "miles": 23,
+    "units": 1,
+    "price": 549900,
+    "rent": 3300,
+    "verdict": "Pass",
+    "maxOffer": 245000,
+    "url": "https://www.redfin.com/MA/Lynn/294-Eastern-Ave-01902/home/11561668"
    }
   ],
   "skipped": [
@@ -703,11 +785,6 @@
    {
     "id": "ma-lowell-174-willard-st",
     "url": "https://www.redfin.com/MA/Lowell/174-Willard-St-01850/home/11646826",
-    "why": "missing from town page"
-   },
-   {
-    "id": "ma-lowell-37-barclay-st",
-    "url": "https://www.redfin.com/MA/Lowell/37-Barclay-St-01851/home/11628875",
     "why": "missing from town page"
    },
    {
@@ -786,8 +863,8 @@
     "why": "missing from town page"
    },
    {
-    "id": "nh-nashua-29-w-hobart-st",
-    "url": "https://www.redfin.com/NH/Nashua/29-W-Hobart-St-03060/home/88088017",
+    "id": "ma-lawrence-54-jefferson-st",
+    "url": "https://www.redfin.com/MA/Lawrence/54-Jefferson-St-01843/home/11317127",
     "why": "missing from town page"
    },
    {
@@ -799,12 +876,17 @@
     "id": "nh-nashua-40-grand-ave",
     "url": "https://www.redfin.com/NH/Nashua/40-Grand-Ave-03060/home/88085829",
     "why": "missing from town page"
+   },
+   {
+    "id": "nh-nashua-26-saint-josephs-dr",
+    "url": "https://www.redfin.com/NH/Nashua/26-Saint-Josephs-Dr-03060/home/88091673",
+    "why": "missing from town page"
    }
   ],
   "errors": [],
   "comps": 7,
-  "checkTotal": 202,
-  "compsTotal": 1028,
-  "total": 1532
+  "checkTotal": 195,
+  "compsTotal": 1035,
+  "total": 1533
  }
 }
