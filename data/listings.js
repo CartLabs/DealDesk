@@ -102,7 +102,10 @@ window.SEED_LISTINGS = [
     "priceWas": 610000,
     "priceChangedAt": "2026-10-21T10:00:00Z",
     "sqft": 2594,
-    "yearBuilt": 1920
+    "yearBuilt": 1920,
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "man-371-spruce",
@@ -500,8 +503,9 @@ window.SEED_LISTINGS = [
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-10-02",
     "addedAt": "2026-10-03T02:45:00Z",
-    "gone": {
-      "date": "2026-10-28"
+    "sold": {
+      "date": "2026-12-09",
+      "price": 675000
     }
   },
   {
@@ -772,8 +776,9 @@ window.SEED_LISTINGS = [
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-10-02",
     "addedAt": "2026-10-03T02:45:00Z",
-    "gone": {
-      "date": "2026-10-28"
+    "sold": {
+      "date": "2026-12-07",
+      "price": 825000
     }
   },
   {
@@ -1240,7 +1245,11 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-10-02",
     "addedAt": "2026-10-03T02:45:00Z",
     "priceWas": 824900,
-    "priceChangedAt": "2026-10-07T10:55:37.577Z"
+    "priceChangedAt": "2026-10-07T10:55:37.577Z",
+    "sold": {
+      "date": "2026-12-10",
+      "price": 770000
+    }
   },
   {
     "id": "ma-methuen-62-64-hampshire-st",
@@ -2940,16 +2949,18 @@ window.SEED_LISTINGS = [
     "miles": 43,
     "type": "Two-family",
     "units": 2,
-    "price": 760000,
+    "price": 590000,
     "rent": 5600,
     "url": "https://www.redfin.com/MA/Brockton/112-Ford-St-02301/home/16322723",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Zumper Brockton averages, assuming 6 bedrooms split as 3BR + 3BR. Taxes and insurance are estimated. Unit count (2) is inferred from 6 beds and 2 baths; the listing page did not show it.",
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-10-02",
     "addedAt": "2026-10-03T02:45:00Z",
-    "gone": {
-      "date": "2026-10-28"
-    }
+    "sqft": 2335,
+    "yearBuilt": 1889,
+    "relistedAt": "2026-12-10T10:00:00Z",
+    "priceWas": 760000,
+    "priceChangedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "ma-brockton-65-wayland-st",
@@ -6055,15 +6066,15 @@ window.SEED_LISTINGS = [
     "miles": 38,
     "type": "Two-family",
     "units": 2,
-    "price": 639999,
+    "price": 629999,
     "rent": 4500,
     "url": "https://www.redfin.com/MA/Worcester/6-Delaware-St-01603/home/16650271",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Worcester averages, assuming 6 bedrooms split as 3BR + 3BR. Taxes and insurance are estimated. Unit count (2) is inferred from 6 beds and 2.5 baths; the listing page did not show it.",
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-10-07",
     "addedAt": "2026-10-07T10:55:37.577Z",
-    "priceWas": 644999,
-    "priceChangedAt": "2026-11-12T10:00:00Z",
+    "priceWas": 639999,
+    "priceChangedAt": "2026-12-10T10:00:00Z",
     "sqft": 2438,
     "yearBuilt": 1890
   },
@@ -6143,7 +6154,11 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-10-07",
     "addedAt": "2026-10-07T10:55:37.577Z",
     "priceWas": 825000,
-    "priceChangedAt": "2026-10-14T10:00:00Z"
+    "priceChangedAt": "2026-10-14T10:00:00Z",
+    "sold": {
+      "date": "2026-12-08",
+      "price": 780000
+    }
   },
   {
     "id": "ma-worcester-78-birch-st",
@@ -6273,15 +6288,15 @@ window.SEED_LISTINGS = [
     "miles": 38,
     "type": "Two-family",
     "units": 2,
-    "price": 350000,
+    "price": 325000,
     "rent": 3600,
     "url": "https://www.redfin.com/MA/Worcester/15-Genessee-St-01603/home/16650417",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Worcester averages, assuming 2 bedrooms split as 1BR + 1BR. Taxes and insurance are estimated. Unit count (2) is inferred from 2 beds and 4 baths; the listing page did not show it.",
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-10-07",
     "addedAt": "2026-10-07T10:55:37.577Z",
-    "priceWas": 375000,
-    "priceChangedAt": "2026-11-12T10:00:00Z",
+    "priceWas": 350000,
+    "priceChangedAt": "2026-12-10T10:00:00Z",
     "sqft": 2978,
     "yearBuilt": 1918
   },
@@ -6535,7 +6550,10 @@ window.SEED_LISTINGS = [
     "priceWas": 468000,
     "priceChangedAt": "2026-11-12T10:00:00Z",
     "sqft": 2272,
-    "yearBuilt": 1853
+    "yearBuilt": 1853,
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "ma-worcester-120-southgate-st",
@@ -6794,7 +6812,11 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-10-07",
     "addedAt": "2026-10-07T10:55:37.577Z",
     "priceWas": 759900,
-    "priceChangedAt": "2026-10-21T10:00:00Z"
+    "priceChangedAt": "2026-10-21T10:00:00Z",
+    "sold": {
+      "date": "2026-12-01",
+      "price": 750000
+    }
   },
   {
     "id": "ma-worcester-576-franklin-st",
@@ -7191,14 +7213,14 @@ window.SEED_LISTINGS = [
     "miles": 39,
     "type": "Two-family",
     "units": 2,
-    "price": 209200,
+    "price": 208900,
     "rent": 5075,
     "url": "https://www.redfin.com/NH/Boscawen/7-Tremont-St-03303/home/205113635",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Concord averages, assuming 6 bedrooms split as 3BR + 3BR. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-10-10",
     "addedAt": "2026-10-10T12:53:00.858Z",
-    "priceWas": 209300,
-    "priceChangedAt": "2026-12-08T10:00:00Z",
+    "priceWas": 209200,
+    "priceChangedAt": "2026-12-10T10:00:00Z",
     "yearBuilt": 1825
   },
   {
@@ -7557,8 +7579,9 @@ window.SEED_LISTINGS = [
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-10-14",
     "addedAt": "2026-10-14T10:00:00Z",
-    "gone": {
-      "date": "2026-10-29"
+    "sold": {
+      "date": "2026-12-08",
+      "price": 965000
     }
   },
   {
@@ -8177,7 +8200,10 @@ window.SEED_LISTINGS = [
     "priceWas": 419900,
     "priceChangedAt": "2026-11-10T10:00:00Z",
     "sqft": 3531,
-    "yearBuilt": 1910
+    "yearBuilt": 1910,
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "ma-fitchburg-57-chester-st",
@@ -8477,8 +8503,9 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-10-14T10:00:00Z",
     "priceWas": 419000,
     "priceChangedAt": "2026-10-16T10:00:00Z",
-    "gone": {
-      "date": "2026-11-02"
+    "sold": {
+      "date": "2026-11-30",
+      "price": 420000
     }
   },
   {
@@ -8770,8 +8797,9 @@ window.SEED_LISTINGS = [
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-10-14",
     "addedAt": "2026-10-14T10:00:00Z",
-    "gone": {
-      "date": "2026-11-07"
+    "sold": {
+      "date": "2026-12-03",
+      "price": 670000
     }
   },
   {
@@ -8845,8 +8873,9 @@ window.SEED_LISTINGS = [
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-10-14",
     "addedAt": "2026-10-14T10:00:00Z",
-    "gone": {
-      "date": "2026-11-21"
+    "sold": {
+      "date": "2026-12-07",
+      "price": 650000
     }
   },
   {
@@ -9049,15 +9078,15 @@ window.SEED_LISTINGS = [
     "miles": 38,
     "type": "Two-family",
     "units": 2,
-    "price": 615000,
+    "price": 605000,
     "rent": 4000,
     "url": "https://www.redfin.com/MA/Worcester/19-Westminster-St-01605/home/16671192",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Worcester averages, assuming 4 bedrooms split as 2BR + 2BR. Taxes and insurance are estimated. Unit count (2) is inferred from 4 beds and 3 baths; the listing page did not show it.",
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-10-14",
     "addedAt": "2026-10-14T10:00:00Z",
-    "priceWas": 620000,
-    "priceChangedAt": "2026-11-06T10:00:00Z",
+    "priceWas": 615000,
+    "priceChangedAt": "2026-12-10T10:00:00Z",
     "sqft": 2521,
     "yearBuilt": 1899
   },
@@ -9476,7 +9505,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-10-15",
     "addedAt": "2026-10-15T10:00:00Z",
     "sqft": 2804,
-    "yearBuilt": 1987
+    "yearBuilt": 1987,
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "ma-haverhill-67-moore-st",
@@ -9689,7 +9721,11 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Haverhill averages, assuming 6 bedrooms split as 3BR + 3BR. Taxes and insurance are estimated. Unit count (2) is inferred from 6 beds and 2 baths; the listing page did not show it.",
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-10-16",
-    "addedAt": "2026-10-16T10:00:00Z"
+    "addedAt": "2026-10-16T10:00:00Z",
+    "sold": {
+      "date": "2026-12-09",
+      "price": 780000
+    }
   },
   {
     "id": "nh-manchester-495-manchester-st",
@@ -10645,7 +10681,11 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Lynn averages, assuming 8 bedrooms split as 3BR + 3BR + 2BR. Taxes and insurance are estimated. Unit count (3) is inferred from 8 beds and 3 baths; the listing page did not show it.",
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-10-24",
-    "addedAt": "2026-10-24T10:00:00Z"
+    "addedAt": "2026-10-24T10:00:00Z",
+    "sold": {
+      "date": "2026-12-08",
+      "price": 860000
+    }
   },
   {
     "id": "ma-leominster-282-lancaster-st",
@@ -11261,15 +11301,15 @@ window.SEED_LISTINGS = [
     "miles": 38,
     "type": "Two-family",
     "units": 2,
-    "price": 455000,
+    "price": 445000,
     "rent": 4000,
     "url": "https://www.redfin.com/MA/Worcester/128-Endicott-St-01610/home/16664373",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Worcester averages, assuming 4 bedrooms split as 2BR + 2BR. Taxes and insurance are estimated. Unit count (2) is inferred from 4 beds and 3 baths; the listing page did not show it.",
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-10-30",
     "addedAt": "2026-10-30T10:00:00Z",
-    "priceWas": 475000,
-    "priceChangedAt": "2026-11-09T10:00:00Z",
+    "priceWas": 455000,
+    "priceChangedAt": "2026-12-10T10:00:00Z",
     "sqft": 1300,
     "yearBuilt": 1890
   },
@@ -11955,7 +11995,7 @@ window.SEED_LISTINGS = [
     "miles": 25,
     "type": "Two-family",
     "units": 2,
-    "price": 645500,
+    "price": 629500,
     "rent": 3700,
     "url": "https://www.redfin.com/MA/Leominster/200-Pleasant-St-01453/home/16541636",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Leominster averages, assuming 4 bedrooms split as 2BR + 2BR. Taxes and insurance are estimated. Unit count (2) is inferred from 4 beds and 2 baths; the listing page did not show it.",
@@ -11963,7 +12003,9 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-06",
     "addedAt": "2026-11-06T10:00:00Z",
     "sqft": 2040,
-    "yearBuilt": 1900
+    "yearBuilt": 1900,
+    "priceWas": 645500,
+    "priceChangedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "ma-fitchburg-90-92-pleasant-st",
@@ -12285,7 +12327,10 @@ window.SEED_LISTINGS = [
     "sqft": 1296,
     "yearBuilt": 1900,
     "priceWas": 475000,
-    "priceChangedAt": "2026-11-20T10:00:00Z"
+    "priceChangedAt": "2026-11-20T10:00:00Z",
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "ma-lowell-199-mount-hope-st",
@@ -12372,7 +12417,7 @@ window.SEED_LISTINGS = [
     "miles": 3,
     "type": "Single-family",
     "units": 1,
-    "price": 400000,
+    "price": 398000,
     "rent": 2700,
     "url": "https://www.redfin.com/MA/Lowell/1088-Bridge-St-01850/home/11639854",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Lowell average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
@@ -12380,8 +12425,8 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1302,
     "yearBuilt": 1900,
-    "priceWas": 420000,
-    "priceChangedAt": "2026-11-24T10:00:00Z"
+    "priceWas": 400000,
+    "priceChangedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "ma-lowell-142-university-ave",
@@ -12747,9 +12792,9 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Methuen average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
-    "gone": {
-      "date": "2026-11-23"
-    }
+    "sqft": 1374,
+    "yearBuilt": 1927,
+    "relistedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "ma-methuen-41-linwood-ave",
@@ -12846,14 +12891,16 @@ window.SEED_LISTINGS = [
     "miles": 7,
     "type": "Single-family",
     "units": 1,
-    "price": 509900,
+    "price": 450000,
     "rent": 3175,
     "url": "https://www.redfin.com/MA/Methuen/7-Goldsmith-Ct-01844/home/11338486",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Methuen average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1707,
-    "yearBuilt": 1930
+    "yearBuilt": 1930,
+    "priceWas": 509900,
+    "priceChangedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "ma-lawrence-213-mount-vernon",
@@ -13451,14 +13498,16 @@ window.SEED_LISTINGS = [
     "miles": 11,
     "type": "Single-family",
     "units": 1,
-    "price": 450000,
+    "price": 445000,
     "rent": 2925,
     "url": "https://www.redfin.com/NH/Nashua/8-Antrim-St-03063/home/88088448",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Nashua average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1464,
-    "yearBuilt": 1983
+    "yearBuilt": 1983,
+    "priceWas": 450000,
+    "priceChangedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "nh-nashua-53-tenby-dr",
@@ -13536,7 +13585,11 @@ window.SEED_LISTINGS = [
     "sqft": 1900,
     "yearBuilt": 1956,
     "priceWas": 500000,
-    "priceChangedAt": "2026-11-14T10:00:00Z"
+    "priceChangedAt": "2026-11-14T10:00:00Z",
+    "sold": {
+      "date": "2026-12-08",
+      "price": 425000
+    }
   },
   {
     "id": "nh-nashua-33-charlotte-ave",
@@ -13872,7 +13925,7 @@ window.SEED_LISTINGS = [
     "miles": 14,
     "type": "Single-family",
     "units": 1,
-    "price": 489900,
+    "price": 475000,
     "rent": 2300,
     "url": "https://www.redfin.com/MA/Haverhill/21-S-River-St-01835/home/11328795",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Haverhill average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
@@ -13880,8 +13933,8 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 952,
     "yearBuilt": 1852,
-    "priceWas": 499900,
-    "priceChangedAt": "2026-11-21T10:00:00Z"
+    "priceWas": 489900,
+    "priceChangedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "ma-haverhill-184-groveland-st",
@@ -14146,7 +14199,10 @@ window.SEED_LISTINGS = [
     "sqft": 2180,
     "yearBuilt": 1964,
     "priceWas": 550000,
-    "priceChangedAt": "2026-11-13T10:00:00Z"
+    "priceChangedAt": "2026-11-13T10:00:00Z",
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "nh-derry-601-collettes-grove-rd",
@@ -14156,7 +14212,7 @@ window.SEED_LISTINGS = [
     "miles": 15,
     "type": "Single-family",
     "units": 1,
-    "price": 409000,
+    "price": 369900,
     "rent": 2375,
     "url": "https://www.redfin.com/NH/Derry/601-Collettes-Grove-Rd-03038/home/88321947",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Derry average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
@@ -14164,8 +14220,8 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 996,
     "yearBuilt": 1930,
-    "priceWas": 419900,
-    "priceChangedAt": "2026-11-13T10:00:00Z"
+    "priceWas": 409000,
+    "priceChangedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "nh-derry-9-beaver-lake-rd",
@@ -14524,7 +14580,7 @@ window.SEED_LISTINGS = [
     "miles": 23,
     "type": "Single-family",
     "units": 1,
-    "price": 485000,
+    "price": 449900,
     "rent": 3300,
     "url": "https://www.redfin.com/MA/Lynn/347-Western-Ave-01904/home/11322109",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Lynn average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
@@ -14532,8 +14588,8 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1456,
     "yearBuilt": 1892,
-    "priceWas": 489900,
-    "priceChangedAt": "2026-11-17T10:00:00Z"
+    "priceWas": 485000,
+    "priceChangedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "ma-lynn-16-churchill-pl",
@@ -14851,14 +14907,16 @@ window.SEED_LISTINGS = [
     "miles": 24,
     "type": "Single-family",
     "units": 1,
-    "price": 524900,
+    "price": 514900,
     "rent": 2650,
     "url": "https://www.redfin.com/NH/Manchester/126-Glen-Forest-Dr-03109/home/88245562",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Manchester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 2036,
-    "yearBuilt": 1978
+    "yearBuilt": 1978,
+    "priceWas": 524900,
+    "priceChangedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "nh-manchester-158-maurice-st",
@@ -14952,8 +15010,9 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Manchester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
-    "gone": {
-      "date": "2026-11-26"
+    "sold": {
+      "date": "2026-12-10",
+      "price": 467000
     }
   },
   {
@@ -15030,8 +15089,9 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Manchester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
-    "gone": {
-      "date": "2026-11-26"
+    "sold": {
+      "date": "2026-12-10",
+      "price": 338000
     }
   },
   {
@@ -15255,8 +15315,9 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1508,
     "yearBuilt": 1954,
-    "gone": {
-      "date": "2026-12-01"
+    "sold": {
+      "date": "2026-12-09",
+      "price": 386000
     }
   },
   {
@@ -15492,8 +15553,9 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Manchester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
-    "gone": {
-      "date": "2026-11-26"
+    "sold": {
+      "date": "2026-12-08",
+      "price": 390000
     }
   },
   {
@@ -15654,8 +15716,9 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 884,
     "yearBuilt": 1953,
-    "gone": {
-      "date": "2026-11-27"
+    "sold": {
+      "date": "2026-12-07",
+      "price": 355000
     }
   },
   {
@@ -15880,7 +15943,10 @@ window.SEED_LISTINGS = [
     "sqft": 1473,
     "yearBuilt": 1925,
     "priceWas": 460000,
-    "priceChangedAt": "2026-11-12T10:00:00Z"
+    "priceChangedAt": "2026-11-12T10:00:00Z",
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "ma-leominster-21-graham",
@@ -15992,7 +16058,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1320,
-    "yearBuilt": 1915
+    "yearBuilt": 1915,
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "ma-leominster-161-11th",
@@ -16055,14 +16124,16 @@ window.SEED_LISTINGS = [
     "miles": 25,
     "type": "Single-family",
     "units": 1,
-    "price": 349900,
+    "price": 345000,
     "rent": 2425,
     "url": "https://www.redfin.com/MA/Leominster/397-Mechanic-St-01453/home/16543789",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Leominster average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1336,
-    "yearBuilt": 1900
+    "yearBuilt": 1900,
+    "priceWas": 349900,
+    "priceChangedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "ma-leominster-60-judy-dr",
@@ -16886,8 +16957,9 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Fitchburg average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
-    "gone": {
-      "date": "2026-11-26"
+    "sold": {
+      "date": "2026-12-09",
+      "price": 380000
     }
   },
   {
@@ -17107,7 +17179,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 2156,
-    "yearBuilt": 1900
+    "yearBuilt": 1900,
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "ma-worcester-79-andrews-ave",
@@ -17356,7 +17431,7 @@ window.SEED_LISTINGS = [
     "miles": 38,
     "type": "Single-family",
     "units": 1,
-    "price": 467000,
+    "price": 455000,
     "rent": 2475,
     "url": "https://www.redfin.com/MA/Worcester/26-Calumet-Ave-01606/home/16657597",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
@@ -17364,8 +17439,8 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1200,
     "yearBuilt": 1943,
-    "priceWas": 480000,
-    "priceChangedAt": "2026-11-16T10:00:00Z"
+    "priceWas": 467000,
+    "priceChangedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "ma-worcester-223-beverly-rd",
@@ -17412,7 +17487,7 @@ window.SEED_LISTINGS = [
     "miles": 38,
     "type": "Single-family",
     "units": 1,
-    "price": 425000,
+    "price": 392000,
     "rent": 2800,
     "url": "https://www.redfin.com/MA/Worcester/21-Marland-Rd-01606/home/16661176",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
@@ -17420,8 +17495,8 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1377,
     "yearBuilt": 1950,
-    "priceWas": 455000,
-    "priceChangedAt": "2026-11-12T10:00:00Z"
+    "priceWas": 425000,
+    "priceChangedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "ma-worcester-46-lyman-st",
@@ -17627,8 +17702,9 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
-    "gone": {
-      "date": "2026-11-26"
+    "sold": {
+      "date": "2026-12-09",
+      "price": 455000
     }
   },
   {
@@ -17707,14 +17783,14 @@ window.SEED_LISTINGS = [
     "miles": 38,
     "type": "Single-family",
     "units": 1,
-    "price": 447500,
+    "price": 437000,
     "rent": 2475,
     "url": "https://www.redfin.com/MA/Worcester/50-Dillon-St-01604/home/16658262",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
-    "priceWas": 455000,
-    "priceChangedAt": "2026-11-10T10:00:00Z",
+    "priceWas": 447500,
+    "priceChangedAt": "2026-12-10T10:00:00Z",
     "sqft": 1568,
     "yearBuilt": 1979
   },
@@ -18023,8 +18099,9 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1360,
     "yearBuilt": 1947,
-    "gone": {
-      "date": "2026-12-01"
+    "sold": {
+      "date": "2026-12-09",
+      "price": 400000
     }
   },
   {
@@ -18528,7 +18605,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1502,
-    "yearBuilt": 1952
+    "yearBuilt": 1952,
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "ma-worcester-10-arbutus-rd",
@@ -18545,7 +18625,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1876,
-    "yearBuilt": 1928
+    "yearBuilt": 1928,
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "ma-worcester-34-saint-elmo-rd",
@@ -18644,7 +18727,7 @@ window.SEED_LISTINGS = [
     "miles": 38,
     "type": "Single-family",
     "units": 1,
-    "price": 325000,
+    "price": 315000,
     "rent": 2200,
     "url": "https://www.redfin.com/MA/Worcester/16-Winnipeg-St-01607/home/16648630",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
@@ -18652,8 +18735,8 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1235,
     "yearBuilt": 1930,
-    "priceWas": 335000,
-    "priceChangedAt": "2026-11-14T10:00:00Z"
+    "priceWas": 325000,
+    "priceChangedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "ma-worcester-79-chilmark-st",
@@ -19150,9 +19233,7 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1549,
     "yearBuilt": 1925,
-    "gone": {
-      "date": "2026-12-05"
-    }
+    "relistedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "ma-worcester-22-new-york-st",
@@ -19260,7 +19341,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1416,
-    "yearBuilt": 1880
+    "yearBuilt": 1880,
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "ma-worcester-90-locust-ave",
@@ -19377,14 +19461,16 @@ window.SEED_LISTINGS = [
     "miles": 38,
     "type": "Single-family",
     "units": 1,
-    "price": 499900,
+    "price": 479900,
     "rent": 2800,
     "url": "https://www.redfin.com/MA/Worcester/21-Arbutus-Rd-01606/home/16659396",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1937,
-    "yearBuilt": 1926
+    "yearBuilt": 1926,
+    "priceWas": 499900,
+    "priceChangedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "ma-worcester-21-dryden-st",
@@ -19762,7 +19848,10 @@ window.SEED_LISTINGS = [
     "sqft": 1501,
     "yearBuilt": 1900,
     "priceWas": 365000,
-    "priceChangedAt": "2026-11-19T10:00:00Z"
+    "priceChangedAt": "2026-11-19T10:00:00Z",
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "nh-concord-17-joffre-st",
@@ -19815,7 +19904,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 938,
-    "yearBuilt": 1967
+    "yearBuilt": 1967,
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "nh-concord-17-5-clinton-st-51",
@@ -20370,7 +20462,7 @@ window.SEED_LISTINGS = [
     "miles": 43,
     "type": "Single-family",
     "units": 1,
-    "price": 522900,
+    "price": 509000,
     "rent": 3075,
     "url": "https://www.redfin.com/MA/Brockton/129-Wentworth-Ave-02301/home/16330895",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
@@ -20378,8 +20470,8 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1116,
     "yearBuilt": 1960,
-    "priceWas": 532900,
-    "priceChangedAt": "2026-11-24T10:00:00Z"
+    "priceWas": 522900,
+    "priceChangedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "ma-brockton-55-taylor-ave",
@@ -20825,8 +20917,9 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
-    "gone": {
-      "date": "2026-11-26"
+    "sold": {
+      "date": "2026-12-08",
+      "price": 360000
     }
   },
   {
@@ -21727,7 +21820,7 @@ window.SEED_LISTINGS = [
     "miles": 47,
     "type": "Single-family",
     "units": 1,
-    "price": 449900,
+    "price": 425000,
     "rent": 3425,
     "url": "https://www.redfin.com/NH/Rochester/89-Walnut-St-03867/home/108639338",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Rochester average for a 5-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
@@ -21735,8 +21828,8 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 2234,
     "yearBuilt": 1882,
-    "priceWas": 479000,
-    "priceChangedAt": "2026-11-25T10:00:00Z"
+    "priceWas": 449900,
+    "priceChangedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "nh-rochester-10-glenwood-ave",
@@ -21773,9 +21866,7 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1458,
     "yearBuilt": 1973,
-    "gone": {
-      "date": "2026-12-08"
-    }
+    "relistedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "nh-rochester-9-crockett-st",
@@ -21997,14 +22088,14 @@ window.SEED_LISTINGS = [
     "miles": 47,
     "type": "Single-family",
     "units": 1,
-    "price": 359000,
+    "price": 345000,
     "rent": 2850,
     "url": "https://www.redfin.com/NH/Rochester/23-High-St-03867/home/108640825",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Rochester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
-    "priceWas": 370000,
-    "priceChangedAt": "2026-11-09T10:00:00Z",
+    "priceWas": 359000,
+    "priceChangedAt": "2026-12-10T10:00:00Z",
     "sqft": 1638,
     "yearBuilt": 1935
   },
@@ -22173,7 +22264,7 @@ window.SEED_LISTINGS = [
     "miles": 7,
     "type": "Single-family",
     "units": 1,
-    "price": 474900,
+    "price": 469900,
     "rent": 2650,
     "url": "https://www.redfin.com/MA/Methuen/12-Hadley-Rd-01844/home/8326600",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Methuen average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
@@ -22181,8 +22272,8 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-09T10:00:00Z",
     "sqft": 1000,
     "yearBuilt": 1955,
-    "priceWas": 479900,
-    "priceChangedAt": "2026-11-17T10:00:00Z"
+    "priceWas": 474900,
+    "priceChangedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "ma-leominster-128-birchcroft-rd",
@@ -22219,7 +22310,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-09",
     "addedAt": "2026-11-09T10:00:00Z",
     "sqft": 1821,
-    "yearBuilt": 1900
+    "yearBuilt": 1900,
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "ma-fitchburg-165-summer-st",
@@ -22246,7 +22340,7 @@ window.SEED_LISTINGS = [
     "miles": 3,
     "type": "Single-family",
     "units": 1,
-    "price": 299999,
+    "price": 279999,
     "rent": 3225,
     "url": "https://www.redfin.com/MA/Lowell/19-Blinkhorn-Ave-01850/home/11642011",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Lowell average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
@@ -22254,8 +22348,8 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-10T10:00:00Z",
     "sqft": 1064,
     "yearBuilt": 1880,
-    "priceWas": 329900,
-    "priceChangedAt": "2026-11-19T10:00:00Z"
+    "priceWas": 299999,
+    "priceChangedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "ma-lawrence-301-salem-st",
@@ -22522,7 +22616,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1956,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Lowell average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-12",
-    "addedAt": "2026-11-12T10:00:00Z"
+    "addedAt": "2026-11-12T10:00:00Z",
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "ma-lowell-343-clark-rd",
@@ -22682,14 +22779,16 @@ window.SEED_LISTINGS = [
     "miles": 14,
     "type": "Single-family",
     "units": 1,
-    "price": 499900,
+    "price": 489900,
     "rent": 2750,
     "url": "https://www.redfin.com/MA/Haverhill/6-Summit-Ave-01830/home/11302533",
     "sqft": 1725,
     "yearBuilt": 1910,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Haverhill average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-12",
-    "addedAt": "2026-11-12T10:00:00Z"
+    "addedAt": "2026-11-12T10:00:00Z",
+    "priceWas": 499900,
+    "priceChangedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "ma-haverhill-30-kelly-st",
@@ -22820,7 +22919,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1910,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Lynn average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-12",
-    "addedAt": "2026-11-12T10:00:00Z"
+    "addedAt": "2026-11-12T10:00:00Z",
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "ma-lynn-223-linwood-st",
@@ -22855,7 +22957,10 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Manchester averages, assuming 5 bedrooms split as 3BR + 2BR. Taxes and insurance are estimated. Unit count (2) is inferred from 5 beds and 3 baths; the listing page did not show it.",
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-11-12",
-    "addedAt": "2026-11-12T10:00:00Z"
+    "addedAt": "2026-11-12T10:00:00Z",
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "nh-manchester-521-merrimack-st",
@@ -22991,8 +23096,9 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Manchester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-12",
     "addedAt": "2026-11-12T10:00:00Z",
-    "gone": {
-      "date": "2026-11-30"
+    "sold": {
+      "date": "2026-12-10",
+      "price": 410000
     }
   },
   {
@@ -23010,7 +23116,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1952,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Leominster average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-12",
-    "addedAt": "2026-11-12T10:00:00Z"
+    "addedAt": "2026-11-12T10:00:00Z",
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "ma-fitchburg-20-22-hazel-st",
@@ -23088,7 +23197,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1963,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Fitchburg average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-12",
-    "addedAt": "2026-11-12T10:00:00Z"
+    "addedAt": "2026-11-12T10:00:00Z",
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "ma-worcester-8-arcadia-st",
@@ -23305,7 +23417,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1926,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-12",
-    "addedAt": "2026-11-12T10:00:00Z"
+    "addedAt": "2026-11-12T10:00:00Z",
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "ma-worcester-6-ellestuen-rd",
@@ -23661,7 +23776,10 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Manchester averages, assuming 4 bedrooms split as 2BR + 2BR. Taxes and insurance are estimated. Unit count (2) is inferred from 4 beds and 2 baths; the listing page did not show it.",
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-11-13",
-    "addedAt": "2026-11-13T10:00:00Z"
+    "addedAt": "2026-11-13T10:00:00Z",
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "nh-manchester-222-seames-dr",
@@ -23954,8 +24072,9 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Dover average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-13",
     "addedAt": "2026-11-13T10:00:00Z",
-    "gone": {
-      "date": "2026-12-03"
+    "sold": {
+      "date": "2026-12-08",
+      "price": 380000
     }
   },
   {
@@ -24162,7 +24281,10 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Methuen averages, assuming 6 bedrooms split as 2BR + 2BR + 2BR. Taxes and insurance are estimated. Unit count (3) is inferred from 6 beds and 3 baths; the listing page did not show it.",
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-11-14",
-    "addedAt": "2026-11-14T10:00:00Z"
+    "addedAt": "2026-11-14T10:00:00Z",
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "ma-methuen-33-lincoln-st",
@@ -24253,7 +24375,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1914,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Leominster average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-14",
-    "addedAt": "2026-11-14T10:00:00Z"
+    "addedAt": "2026-11-14T10:00:00Z",
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "ma-fitchburg-83-85-overland-st",
@@ -24458,8 +24583,9 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Leominster average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-15",
     "addedAt": "2026-11-15T10:00:00Z",
-    "gone": {
-      "date": "2026-12-04"
+    "sold": {
+      "date": "2026-12-08",
+      "price": 490000
     }
   },
   {
@@ -24477,7 +24603,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1890,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Haverhill average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-16",
-    "addedAt": "2026-11-16T10:00:00Z"
+    "addedAt": "2026-11-16T10:00:00Z",
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "ma-fitchburg-45-townsend-st",
@@ -24523,7 +24652,7 @@ window.SEED_LISTINGS = [
     "miles": 3,
     "type": "Two-family",
     "units": 2,
-    "price": 579900,
+    "price": 569900,
     "rent": 4100,
     "url": "https://www.redfin.com/MA/Lowell/10-Abbott-St-01852/home/11644337",
     "sqft": 1404,
@@ -24531,7 +24660,9 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Lowell averages, assuming 4 bedrooms split as 2BR + 2BR. Taxes and insurance are estimated. Unit count (2) is inferred from 4 beds and 2 baths; the listing page did not show it.",
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-11-17",
-    "addedAt": "2026-11-17T10:00:00Z"
+    "addedAt": "2026-11-17T10:00:00Z",
+    "priceWas": 579900,
+    "priceChangedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "ma-methuen-31-lippold-st",
@@ -24636,7 +24767,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1933,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-17",
-    "addedAt": "2026-11-17T10:00:00Z"
+    "addedAt": "2026-11-17T10:00:00Z",
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "nh-concord-56-w-parish-rd",
@@ -24761,7 +24895,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1956,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Manchester average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-18",
-    "addedAt": "2026-11-18T10:00:00Z"
+    "addedAt": "2026-11-18T10:00:00Z",
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "nh-manchester-1059-hayward-st",
@@ -24899,7 +25036,7 @@ window.SEED_LISTINGS = [
     "miles": 38,
     "type": "Single-family",
     "units": 1,
-    "price": 529000,
+    "price": 525000,
     "rent": 2475,
     "url": "https://www.redfin.com/MA/Worcester/17-Florida-Ave-01606/home/16645055",
     "sqft": 1866,
@@ -24907,8 +25044,8 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-18",
     "addedAt": "2026-11-18T10:00:00Z",
-    "priceWas": 539000,
-    "priceChangedAt": "2026-11-30T10:00:00Z"
+    "priceWas": 529000,
+    "priceChangedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "nh-concord-93-s-state-st",
@@ -25098,7 +25235,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1910,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Lynn average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-19",
-    "addedAt": "2026-11-19T10:00:00Z"
+    "addedAt": "2026-11-19T10:00:00Z",
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "ma-leominster-68-cottage-st",
@@ -25126,14 +25266,16 @@ window.SEED_LISTINGS = [
     "miles": 25,
     "type": "Single-family",
     "units": 1,
-    "price": 499900,
+    "price": 484900,
     "rent": 2900,
     "url": "https://www.redfin.com/MA/Leominster/188-Grove-Ave-01453/home/16534839",
     "sqft": 1538,
     "yearBuilt": 1962,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Leominster average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-19",
-    "addedAt": "2026-11-19T10:00:00Z"
+    "addedAt": "2026-11-19T10:00:00Z",
+    "priceWas": 499900,
+    "priceChangedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "ma-leominster-6-ruth-st",
@@ -25186,7 +25328,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1985,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Fitchburg average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-19",
-    "addedAt": "2026-11-19T10:00:00Z"
+    "addedAt": "2026-11-19T10:00:00Z",
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "ma-fitchburg-106-east-st-unit-a",
@@ -25255,7 +25400,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1939,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-19",
-    "addedAt": "2026-11-19T10:00:00Z"
+    "addedAt": "2026-11-19T10:00:00Z",
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "ma-brockton-79-brookville-ave",
@@ -25487,7 +25635,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1962,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Manchester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-20",
-    "addedAt": "2026-11-20T10:00:00Z"
+    "addedAt": "2026-11-20T10:00:00Z",
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "nh-manchester-225-boynton-st",
@@ -25702,7 +25853,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1953,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Nashua average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-21",
-    "addedAt": "2026-11-21T10:00:00Z"
+    "addedAt": "2026-11-21T10:00:00Z",
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "ma-lynn-294-eastern-ave",
@@ -25739,7 +25893,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1912,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Lynn average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-21",
-    "addedAt": "2026-11-21T10:00:00Z"
+    "addedAt": "2026-11-21T10:00:00Z",
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "ma-fitchburg-285-rollstone-st",
@@ -25774,7 +25931,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1979,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-21",
-    "addedAt": "2026-11-21T10:00:00Z"
+    "addedAt": "2026-11-21T10:00:00Z",
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "nh-concord-57-south-st",
@@ -25826,7 +25986,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1966,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-21",
-    "addedAt": "2026-11-21T10:00:00Z"
+    "addedAt": "2026-11-21T10:00:00Z",
+    "gone": {
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "nh-rochester-33-sampson-rd",
@@ -26707,14 +26870,16 @@ window.SEED_LISTINGS = [
     "miles": 14,
     "type": "Single-family",
     "units": 1,
-    "price": 247500,
+    "price": 220000,
     "rent": 2300,
     "url": "https://www.redfin.com/MA/Haverhill/484-Washington-St-01832/home/11308924",
     "sqft": 864,
     "yearBuilt": 1988,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Haverhill average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-29",
-    "addedAt": "2026-11-29T10:00:00Z"
+    "addedAt": "2026-11-29T10:00:00Z",
+    "priceWas": 247500,
+    "priceChangedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "ma-worcester-821-grove-street-ter",
@@ -26861,14 +27026,16 @@ window.SEED_LISTINGS = [
     "miles": 47,
     "type": "Single-family",
     "units": 1,
-    "price": 429900,
+    "price": 419900,
     "rent": 3425,
     "url": "https://www.redfin.com/NH/Rochester/463-Portland-St-03867/home/88207570",
     "sqft": 1750,
     "yearBuilt": 1946,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Rochester average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-12-01",
-    "addedAt": "2026-12-01T10:00:00Z"
+    "addedAt": "2026-12-01T10:00:00Z",
+    "priceWas": 429900,
+    "priceChangedAt": "2026-12-10T10:00:00Z"
   },
   {
     "id": "ma-lowell-39-exeter-st",
@@ -28177,5 +28344,657 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-12-08",
     "addedAt": "2026-12-08T10:00:00Z"
+  },
+  {
+    "id": "ma-lowell-37-c-st",
+    "address": "37 C St",
+    "town": "Lowell",
+    "state": "MA",
+    "miles": 3,
+    "type": "Single-family",
+    "units": 1,
+    "price": 475000,
+    "rent": 2700,
+    "url": "https://www.redfin.com/MA/Lowell/37-C-St-01851/home/11630136",
+    "sqft": 1537,
+    "yearBuilt": 1900,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Lowell average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-methuen-38-weybossett-st",
+    "address": "38 Weybossett St",
+    "town": "Methuen",
+    "state": "MA",
+    "miles": 7,
+    "type": "Single-family",
+    "units": 1,
+    "price": 449000,
+    "rent": 2650,
+    "url": "https://www.redfin.com/MA/Methuen/38-Weybossett-St-01844/home/8302882",
+    "sqft": 1170,
+    "yearBuilt": 1915,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Methuen average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-methuen-55-lowell-st",
+    "address": "55 Lowell St",
+    "town": "Methuen",
+    "state": "MA",
+    "miles": 7,
+    "type": "Single-family",
+    "units": 1,
+    "price": 314900,
+    "rent": 2650,
+    "url": "https://www.redfin.com/MA/Methuen/55-Lowell-St-01844/home/8314154",
+    "sqft": 1301,
+    "yearBuilt": 1950,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Methuen average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-lawrence-37-exchange-st",
+    "address": "37 Exchange St",
+    "town": "Lawrence",
+    "state": "MA",
+    "miles": 8,
+    "type": "Single-family",
+    "units": 1,
+    "price": 395000,
+    "rent": 2850,
+    "url": "https://www.redfin.com/MA/Lawrence/37-Exchange-St-01841/home/11323940",
+    "sqft": 1074,
+    "yearBuilt": 1910,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Lawrence average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "nh-nashua-8-millbrook-dr",
+    "address": "8 Millbrook Dr",
+    "town": "Nashua",
+    "state": "NH",
+    "miles": 11,
+    "type": "Single-family",
+    "units": 1,
+    "price": 450000,
+    "rent": 2925,
+    "url": "https://www.redfin.com/NH/Nashua/8-Millbrook-Dr-03062/home/88078818",
+    "sqft": 1488,
+    "yearBuilt": 1965,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Nashua average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "nh-nashua-45-hunt-st",
+    "address": "45 Hunt St",
+    "town": "Nashua",
+    "state": "NH",
+    "miles": 11,
+    "type": "Single-family",
+    "units": 1,
+    "price": 539900,
+    "rent": 3500,
+    "url": "https://www.redfin.com/NH/Nashua/45-Hunt-St-03060/home/88091949",
+    "sqft": 1792,
+    "yearBuilt": 1952,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Nashua average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "nh-nashua-25-indiana-dr",
+    "address": "25 Indiana Dr",
+    "town": "Nashua",
+    "state": "NH",
+    "miles": 11,
+    "type": "Single-family",
+    "units": 1,
+    "price": 549900,
+    "rent": 2925,
+    "url": "https://www.redfin.com/NH/Nashua/25-Indiana-Dr-03060/home/88094086",
+    "sqft": 1872,
+    "yearBuilt": 1965,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Nashua average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "nh-derry-109-fordway-ext",
+    "address": "109 Fordway Ext",
+    "town": "Derry",
+    "state": "NH",
+    "miles": 15,
+    "type": "Single-family",
+    "units": 1,
+    "price": 535000,
+    "rent": 3100,
+    "url": "https://www.redfin.com/NH/Derry/109-Fordway-Ext-03038/home/88320174",
+    "sqft": 1868,
+    "yearBuilt": 1976,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Derry average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "nh-merrimack-12-forsythia-ln",
+    "address": "12 Forsythia Ln",
+    "town": "Merrimack",
+    "state": "NH",
+    "miles": 17,
+    "type": "Single-family",
+    "units": 1,
+    "price": 425000,
+    "rent": 3750,
+    "url": "https://www.redfin.com/NH/Merrimack/12-Forsythia-Ln-03054/home/108628217",
+    "sqft": 2240,
+    "yearBuilt": 1971,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Merrimack average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-lynn-14-wyoma-st",
+    "address": "14 Wyoma St",
+    "town": "Lynn",
+    "state": "MA",
+    "miles": 23,
+    "type": "Single-family",
+    "units": 1,
+    "price": 499900,
+    "rent": 3300,
+    "url": "https://www.redfin.com/MA/Lynn/14-Wyoma-St-01904/home/11536591",
+    "sqft": 1345,
+    "yearBuilt": 1945,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Lynn average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-lynn-38-wyman-st",
+    "address": "38 Wyman St",
+    "town": "Lynn",
+    "state": "MA",
+    "miles": 23,
+    "type": "Single-family",
+    "units": 1,
+    "price": 550000,
+    "rent": 2650,
+    "url": "https://www.redfin.com/MA/Lynn/38-Wyman-St-01905/home/11322889",
+    "sqft": 1218,
+    "yearBuilt": 1900,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Lynn average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "nh-manchester-708-maple-st",
+    "address": "708 Maple St",
+    "town": "Manchester",
+    "state": "NH",
+    "miles": 24,
+    "type": "Two-family",
+    "units": 2,
+    "price": 620000,
+    "rent": 3975,
+    "url": "https://www.redfin.com/NH/Manchester/708-Maple-St-03104/home/93121125",
+    "sqft": 2548,
+    "yearBuilt": 1922,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Manchester averages, assuming 4 bedrooms split as 2BR + 2BR. Taxes and insurance are estimated. Unit count (2) is inferred from 4 beds and 2 baths; the listing page did not show it.",
+    "unitsInferred": true,
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "nh-manchester-383-manchester-st",
+    "address": "383 Manchester St",
+    "town": "Manchester",
+    "state": "NH",
+    "miles": 24,
+    "type": "Three-family",
+    "units": 3,
+    "price": 629000,
+    "rent": 5950,
+    "url": "https://www.redfin.com/NH/Manchester/383-Manchester-St-03103/home/63526615",
+    "sqft": 2580,
+    "yearBuilt": 1898,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Manchester averages, assuming 6 bedrooms split as 2BR + 2BR + 2BR. Taxes and insurance are estimated. Unit count (3) is inferred from 6 beds and 3 baths; the listing page did not show it.",
+    "unitsInferred": true,
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "nh-manchester-1118-cilley-rd",
+    "address": "1118 Cilley Rd",
+    "town": "Manchester",
+    "state": "NH",
+    "miles": 24,
+    "type": "Single-family",
+    "units": 1,
+    "price": 300000,
+    "rent": 2900,
+    "url": "https://www.redfin.com/NH/Manchester/1118-Cilley-Rd-03103/home/108653643",
+    "sqft": 1598,
+    "yearBuilt": 1906,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Manchester average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "nh-manchester-505-riverdale-ave",
+    "address": "505 Riverdale Ave",
+    "town": "Manchester",
+    "state": "NH",
+    "miles": 24,
+    "type": "Single-family",
+    "units": 1,
+    "price": 369000,
+    "rent": 2650,
+    "url": "https://www.redfin.com/NH/Manchester/505-Riverdale-Ave-03103/home/96638972",
+    "sqft": 1920,
+    "yearBuilt": 1976,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Manchester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-leominster-141-west-st",
+    "address": "141 West St",
+    "town": "Leominster",
+    "state": "MA",
+    "miles": 25,
+    "type": "Single-family",
+    "units": 1,
+    "price": 499900,
+    "rent": 2900,
+    "url": "https://www.redfin.com/MA/Leominster/141-West-St-01453/home/16534408",
+    "sqft": 2443,
+    "yearBuilt": 1865,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Leominster average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-leominster-241-7th-st",
+    "address": "241 7th St",
+    "town": "Leominster",
+    "state": "MA",
+    "miles": 25,
+    "type": "Single-family",
+    "units": 1,
+    "price": 399000,
+    "rent": 2025,
+    "url": "https://www.redfin.com/MA/Leominster/241-7th-St-01453/home/16535019",
+    "sqft": 936,
+    "yearBuilt": 1962,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Leominster average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-leominster-62-smith-st",
+    "address": "62 Smith St",
+    "town": "Leominster",
+    "state": "MA",
+    "miles": 25,
+    "type": "Single-family",
+    "units": 1,
+    "price": 469900,
+    "rent": 2425,
+    "url": "https://www.redfin.com/MA/Leominster/62-Smith-St-01453/home/16533707",
+    "sqft": 1458,
+    "yearBuilt": 1958,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Leominster average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-fitchburg-473-fairmount-st",
+    "address": "473 Fairmount St",
+    "town": "Fitchburg",
+    "state": "MA",
+    "miles": 26,
+    "type": "Two-family",
+    "units": 2,
+    "price": 440500,
+    "rent": 3500,
+    "url": "https://www.redfin.com/MA/Fitchburg/473-Fairmount-St-01420/home/16501002",
+    "sqft": 2364,
+    "yearBuilt": 1985,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Fitchburg averages, assuming 4 bedrooms split as 2BR + 2BR. Taxes and insurance are estimated. Unit count (2) is inferred from 4 beds and 2 baths; the listing page did not show it.",
+    "unitsInferred": true,
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-fitchburg-452-franklin-rd",
+    "address": "452 Franklin Rd",
+    "town": "Fitchburg",
+    "state": "MA",
+    "miles": 26,
+    "type": "Single-family",
+    "units": 1,
+    "price": 415000,
+    "rent": 2200,
+    "url": "https://www.redfin.com/MA/Fitchburg/452-Franklin-Rd-01420/home/16499089",
+    "sqft": 1260,
+    "yearBuilt": 1958,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Fitchburg average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-fitchburg-63-congress-st",
+    "address": "63 Congress St",
+    "town": "Fitchburg",
+    "state": "MA",
+    "miles": 26,
+    "type": "Single-family",
+    "units": 1,
+    "price": 269900,
+    "rent": 2650,
+    "url": "https://www.redfin.com/MA/Fitchburg/63-Congress-St-01420/home/16502538",
+    "sqft": 2498,
+    "yearBuilt": 1905,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Fitchburg average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-fitchburg-634-ashby-state-rd",
+    "address": "634 Ashby State Rd",
+    "town": "Fitchburg",
+    "state": "MA",
+    "miles": 26,
+    "type": "Single-family",
+    "units": 1,
+    "price": 99000,
+    "rent": 2200,
+    "url": "https://www.redfin.com/MA/Fitchburg/634-Ashby-State-Rd-01420/home/16495173",
+    "sqft": 1080,
+    "yearBuilt": 1915,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Fitchburg average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-worcester-17-bowdoin-st",
+    "address": "17 Bowdoin St",
+    "town": "Worcester",
+    "state": "MA",
+    "miles": 38,
+    "type": "Three-family",
+    "units": 3,
+    "price": 599000,
+    "rent": 6000,
+    "url": "https://www.redfin.com/MA/Worcester/17-Bowdoin-St-01609/home/16668464",
+    "sqft": 2580,
+    "yearBuilt": 1890,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Worcester averages, assuming 6 bedrooms split as 2BR + 2BR + 2BR. Taxes and insurance are estimated. Unit count (3) is inferred from 6 beds and 3 baths; the listing page did not show it.",
+    "unitsInferred": true,
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-worcester-10-prentice-st",
+    "address": "10 Prentice St",
+    "town": "Worcester",
+    "state": "MA",
+    "miles": 38,
+    "type": "Two-family",
+    "units": 2,
+    "price": 609900,
+    "rent": 4500,
+    "url": "https://www.redfin.com/MA/Worcester/10-Prentice-St-01604/home/16671410",
+    "sqft": 2604,
+    "yearBuilt": 1880,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Worcester averages, assuming 6 bedrooms split as 3BR + 3BR. Taxes and insurance are estimated. Unit count (2) is inferred from 6 beds and 2 baths; the listing page did not show it.",
+    "unitsInferred": true,
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-worcester-36-farmington-st",
+    "address": "36 Farmington St",
+    "town": "Worcester",
+    "state": "MA",
+    "miles": 38,
+    "type": "Single-family",
+    "units": 1,
+    "price": 425000,
+    "rent": 2475,
+    "url": "https://www.redfin.com/MA/Worcester/36-Farmington-St-01603/home/16672526",
+    "sqft": 1152,
+    "yearBuilt": 1950,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-worcester-583-chandler-st",
+    "address": "583 Chandler St",
+    "town": "Worcester",
+    "state": "MA",
+    "miles": 38,
+    "type": "Single-family",
+    "units": 1,
+    "price": 385000,
+    "rent": 2475,
+    "url": "https://www.redfin.com/MA/Worcester/583-Chandler-St-01602/home/16648828",
+    "sqft": 1220,
+    "yearBuilt": 1922,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-worcester-7-orrison-st",
+    "address": "7 Orrison St",
+    "town": "Worcester",
+    "state": "MA",
+    "miles": 38,
+    "type": "Single-family",
+    "units": 1,
+    "price": 379900,
+    "rent": 2475,
+    "url": "https://www.redfin.com/MA/Worcester/7-Orrison-St-01609/home/16654379",
+    "sqft": 1489,
+    "yearBuilt": 1953,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-worcester-23-varnum-st",
+    "address": "23 Varnum St",
+    "town": "Worcester",
+    "state": "MA",
+    "miles": 38,
+    "type": "Single-family",
+    "units": 1,
+    "price": 400000,
+    "rent": 2475,
+    "url": "https://www.redfin.com/MA/Worcester/23-Varnum-St-01603/home/16672902",
+    "sqft": 1456,
+    "yearBuilt": 1930,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-worcester-11-steele-st",
+    "address": "11 Steele St",
+    "town": "Worcester",
+    "state": "MA",
+    "miles": 38,
+    "type": "Single-family",
+    "units": 1,
+    "price": 374900,
+    "rent": 2800,
+    "url": "https://www.redfin.com/MA/Worcester/11-Steele-St-01607/home/14827044",
+    "sqft": 1685,
+    "yearBuilt": 1952,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "nh-concord-47-forest-ln",
+    "address": "47 Forest Ln",
+    "town": "Concord",
+    "state": "NH",
+    "miles": 39,
+    "type": "Single-family",
+    "units": 1,
+    "price": 429000,
+    "rent": 2375,
+    "url": "https://www.redfin.com/NH/Boscawen/47-Forest-Ln-03303/home/96576252",
+    "sqft": 1360,
+    "yearBuilt": 1999,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Concord average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-brockton-69-beacon-park",
+    "address": "69 Beacon Park",
+    "town": "Brockton",
+    "state": "MA",
+    "miles": 43,
+    "type": "Two-family",
+    "units": 2,
+    "price": 599900,
+    "rent": 4300,
+    "url": "https://www.redfin.com/MA/Brockton/69-Beacon-Park-02302/home/16332775",
+    "sqft": 1562,
+    "yearBuilt": 1900,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Brockton averages, assuming 4 bedrooms split as 2BR + 2BR. Taxes and insurance are estimated. Unit count (2) is inferred from 4 beds and 2 baths; the listing page did not show it.",
+    "unitsInferred": true,
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-brockton-149-tina-ave",
+    "address": "149 Tina Ave",
+    "town": "Brockton",
+    "state": "MA",
+    "miles": 43,
+    "type": "Single-family",
+    "units": 1,
+    "price": 499900,
+    "rent": 3700,
+    "url": "https://www.redfin.com/MA/Brockton/149-Tina-Ave-02302/home/16326966",
+    "sqft": 1200,
+    "yearBuilt": 1960,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-brockton-40-cherry-st",
+    "address": "40 Cherry St",
+    "town": "Brockton",
+    "state": "MA",
+    "miles": 43,
+    "type": "Single-family",
+    "units": 1,
+    "price": 499000,
+    "rent": 3075,
+    "url": "https://www.redfin.com/MA/Brockton/40-Cherry-St-02301/home/16328257",
+    "sqft": 1093,
+    "yearBuilt": 1925,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-brockton-86-dartmouth-st",
+    "address": "86 Dartmouth St",
+    "town": "Brockton",
+    "state": "MA",
+    "miles": 43,
+    "type": "Single-family",
+    "units": 1,
+    "price": 424900,
+    "rent": 3075,
+    "url": "https://www.redfin.com/MA/Brockton/86-Dartmouth-St-02301/home/16334691",
+    "sqft": 892,
+    "yearBuilt": 1925,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-brockton-104-crestfield-dr",
+    "address": "104 Crestfield Dr",
+    "town": "Brockton",
+    "state": "MA",
+    "miles": 43,
+    "type": "Single-family",
+    "units": 1,
+    "price": 350000,
+    "rent": 3075,
+    "url": "https://www.redfin.com/MA/Brockton/104-Crestfield-Dr-02302/home/16336085",
+    "sqft": 996,
+    "yearBuilt": 1964,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-brockton-10-carlisle-st",
+    "address": "10 Carlisle St",
+    "town": "Brockton",
+    "state": "MA",
+    "miles": 43,
+    "type": "Single-family",
+    "units": 1,
+    "price": 430000,
+    "rent": 2375,
+    "url": "https://www.redfin.com/MA/Brockton/10-Carlisle-St-02302/home/16320407",
+    "sqft": 931,
+    "yearBuilt": 1925,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "ma-brockton-106-rangeley-ave",
+    "address": "106 Rangeley Ave",
+    "town": "Brockton",
+    "state": "MA",
+    "miles": 43,
+    "type": "Single-family",
+    "units": 1,
+    "price": 549900,
+    "rent": 3075,
+    "url": "https://www.redfin.com/MA/Brockton/106-Rangeley-Ave-02301/home/16336912",
+    "sqft": 1550,
+    "yearBuilt": 1978,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "nh-rochester-8-phillips-ln",
+    "address": "8 Phillips Ln",
+    "town": "Rochester",
+    "state": "NH",
+    "miles": 47,
+    "type": "Single-family",
+    "units": 1,
+    "price": 399000,
+    "rent": 2200,
+    "url": "https://www.redfin.com/NH/Rochester/8-Phillips-Way-03868/home/101648688",
+    "sqft": 1152,
+    "yearBuilt": 1945,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Rochester average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-10",
+    "addedAt": "2026-12-10T10:00:00Z"
   }
 ];
