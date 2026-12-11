@@ -1101,6 +1101,7 @@ window.SALE_COMPS = [
   {"id":"11330693","town":"Lawrence","state":"MA","kind":"house","price":450000,"sqft":1080,"date":"2026-12-10"},
   {"id":"16534536","town":"Leominster","state":"MA","kind":"house","price":476000,"sqft":1842,"date":"2026-12-10"},
   {"id":"16537112","town":"Leominster","state":"MA","kind":"house","price":533500,"sqft":2427,"date":"2026-12-10"},
+  {"id":"16674827","town":"Worcester","state":"MA","kind":"house","price":417500,"sqft":1538,"date":"2026-12-10"},
   {"id":"79073525","town":"Manchester","state":"NH","kind":"house","price":467000,"sqft":1648,"date":"2026-12-10"},
   {"id":"87986393","town":"Concord","state":"NH","kind":"house","price":875000,"sqft":3042,"date":"2026-12-10"},
   {"id":"88093493","town":"Nashua","state":"NH","kind":"house","price":725000,"sqft":2639,"date":"2026-12-10"},

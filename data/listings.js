@@ -4481,7 +4481,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-10-02",
     "addedAt": "2026-10-03T02:45:00Z",
     "sqft": 3360,
-    "yearBuilt": 1881
+    "yearBuilt": 1881,
+    "gone": {
+      "date": "2026-12-11"
+    }
   },
   {
     "id": "nh-rochester-17-academy-st",
@@ -8693,15 +8696,15 @@ window.SEED_LISTINGS = [
     "miles": 26,
     "type": "Three-family",
     "units": 3,
-    "price": 438000,
+    "price": 427000,
     "rent": 5250,
     "url": "https://www.redfin.com/MA/Fitchburg/67-69-Central-St-01420/home/196599287",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Fitchburg averages, assuming 6 bedrooms split as 2BR + 2BR + 2BR. Taxes and insurance are estimated. Unit count (3) is inferred from 6 beds and 3 baths; the listing page did not show it.",
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-10-14",
     "addedAt": "2026-10-14T10:00:00Z",
-    "priceWas": 448000,
-    "priceChangedAt": "2026-11-15T10:00:00Z",
+    "priceWas": 438000,
+    "priceChangedAt": "2026-12-11T10:00:00Z",
     "sqft": 3078,
     "yearBuilt": 1800
   },
@@ -8856,7 +8859,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-10-14",
     "addedAt": "2026-10-14T10:00:00Z",
     "sqft": 4005,
-    "yearBuilt": 1890
+    "yearBuilt": 1890,
+    "gone": {
+      "date": "2026-12-11"
+    }
   },
   {
     "id": "ma-worcester-99-paine-st",
@@ -13300,14 +13306,16 @@ window.SEED_LISTINGS = [
     "miles": 11,
     "type": "Single-family",
     "units": 1,
-    "price": 445000,
+    "price": 435000,
     "rent": 2925,
     "url": "https://www.redfin.com/NH/Nashua/377-Broad-St-03063/home/88087043",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Nashua average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1092,
-    "yearBuilt": 1978
+    "yearBuilt": 1978,
+    "priceWas": 445000,
+    "priceChangedAt": "2026-12-11T10:00:00Z"
   },
   {
     "id": "nh-nashua-3-alice-dr",
@@ -14287,14 +14295,16 @@ window.SEED_LISTINGS = [
     "miles": 15,
     "type": "Single-family",
     "units": 1,
-    "price": 419900,
+    "price": 409900,
     "rent": 3100,
     "url": "https://www.redfin.com/NH/Derry/35-Highland-Ave-03038/home/88320012",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Derry average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1256,
-    "yearBuilt": 1925
+    "yearBuilt": 1925,
+    "priceWas": 419900,
+    "priceChangedAt": "2026-12-11T10:00:00Z"
   },
   {
     "id": "nh-merrimack-11-stevens-ave",
@@ -14311,7 +14321,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1344,
-    "yearBuilt": 1962
+    "yearBuilt": 1962,
+    "gone": {
+      "date": "2026-12-11"
+    }
   },
   {
     "id": "nh-merrimack-76-tinker-rd",
@@ -17313,7 +17326,10 @@ window.SEED_LISTINGS = [
     "sqft": 1573,
     "yearBuilt": 1982,
     "priceWas": 525000,
-    "priceChangedAt": "2026-11-18T10:00:00Z"
+    "priceChangedAt": "2026-11-18T10:00:00Z",
+    "gone": {
+      "date": "2026-12-11"
+    }
   },
   {
     "id": "ma-worcester-168-chester-st",
@@ -21441,14 +21457,16 @@ window.SEED_LISTINGS = [
     "miles": 43,
     "type": "Single-family",
     "units": 1,
-    "price": 444999,
+    "price": 419999,
     "rent": 3075,
     "url": "https://www.redfin.com/MA/Brockton/223-Elsie-Rd-02302/home/16327283",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1536,
-    "yearBuilt": 1960
+    "yearBuilt": 1960,
+    "priceWas": 444999,
+    "priceChangedAt": "2026-12-11T10:00:00Z"
   },
   {
     "id": "ma-brockton-126-intervale-st",
@@ -21758,7 +21776,10 @@ window.SEED_LISTINGS = [
     "sqft": 1662,
     "yearBuilt": 1900,
     "priceWas": 509999,
-    "priceChangedAt": "2026-11-12T10:00:00Z"
+    "priceChangedAt": "2026-11-12T10:00:00Z",
+    "gone": {
+      "date": "2026-12-11"
+    }
   },
   {
     "id": "ma-brockton-74-oakland-st",
@@ -23550,7 +23571,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1967,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-12",
-    "addedAt": "2026-11-12T10:00:00Z"
+    "addedAt": "2026-11-12T10:00:00Z",
+    "gone": {
+      "date": "2026-12-11"
+    }
   },
   {
     "id": "nh-rochester-48-prospect-st",
@@ -28996,5 +29020,91 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Rochester average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-12-10",
     "addedAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "nh-nashua-42-hills-ferry-rd",
+    "address": "42 Hills Ferry Rd",
+    "town": "Nashua",
+    "state": "NH",
+    "miles": 11,
+    "type": "Single-family",
+    "units": 1,
+    "price": 499900,
+    "rent": 3500,
+    "url": "https://www.redfin.com/NH/Nashua/42-Hills-Ferry-Rd-03064/home/88098737",
+    "sqft": 1800,
+    "yearBuilt": 1984,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Nashua average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-11",
+    "addedAt": "2026-12-11T10:00:00Z"
+  },
+  {
+    "id": "nh-derry-71-n-high-st-3",
+    "address": "71 N High St #3",
+    "town": "Derry",
+    "state": "NH",
+    "miles": 15,
+    "type": "Single-family",
+    "units": 1,
+    "price": 495000,
+    "rent": 2375,
+    "url": "https://www.redfin.com/NH/Derry/71-N-High-St-03038/unit-3/home/103052100",
+    "sqft": 1831,
+    "yearBuilt": 2003,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Derry average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-11",
+    "addedAt": "2026-12-11T10:00:00Z"
+  },
+  {
+    "id": "ma-lynn-5-clarner-rd",
+    "address": "5 Clarner Rd",
+    "town": "Lynn",
+    "state": "MA",
+    "miles": 23,
+    "type": "Single-family",
+    "units": 1,
+    "price": 549900,
+    "rent": 3300,
+    "url": "https://www.redfin.com/MA/Lynn/5-Clarner-Rd-01904/home/11535864",
+    "sqft": 1604,
+    "yearBuilt": 1950,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Lynn average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-11",
+    "addedAt": "2026-12-11T10:00:00Z"
+  },
+  {
+    "id": "ma-fitchburg-82-central-st",
+    "address": "82 Central St,",
+    "town": "Fitchburg",
+    "state": "MA",
+    "miles": 26,
+    "type": "Three-family",
+    "units": 3,
+    "price": 549900,
+    "rent": 5500,
+    "url": "https://www.redfin.com/MA/Fitchburg/82-Central-St-01420/home/16503143",
+    "sqft": 2763,
+    "yearBuilt": 1900,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Fitchburg averages, assuming 7 bedrooms split as 3BR + 2BR + 2BR. Taxes and insurance are estimated. Unit count (3) is inferred from 7 beds and 3 baths; the listing page did not show it.",
+    "unitsInferred": true,
+    "source": "Redfin, pulled 2026-12-11",
+    "addedAt": "2026-12-11T10:00:00Z"
+  },
+  {
+    "id": "ma-worcester-30-stark-rd",
+    "address": "30 Stark Rd",
+    "town": "Worcester",
+    "state": "MA",
+    "miles": 38,
+    "type": "Single-family",
+    "units": 1,
+    "price": 474900,
+    "rent": 2475,
+    "url": "https://www.redfin.com/MA/Worcester/30-Stark-Rd-01602/home/16653906",
+    "sqft": 1738,
+    "yearBuilt": 1956,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-11",
+    "addedAt": "2026-12-11T10:00:00Z"
   }
 ];
