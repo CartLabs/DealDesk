@@ -14533,8 +14533,9 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Lynn average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
-    "gone": {
-      "date": "2026-11-26"
+    "sold": {
+      "date": "2026-12-11",
+      "price": 555000
     }
   },
   {
@@ -15733,7 +15734,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1616,
-    "yearBuilt": 1928
+    "yearBuilt": 1928,
+    "gone": {
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "ma-leominster-246-tisdale-st",
@@ -20170,7 +20174,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1785,
-    "yearBuilt": 1990
+    "yearBuilt": 1990,
+    "gone": {
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "nh-concord-3-hanover-st",
@@ -20581,7 +20588,10 @@ window.SEED_LISTINGS = [
     "sqft": 1008,
     "yearBuilt": 1945,
     "priceWas": 479900,
-    "priceChangedAt": "2026-11-13T10:00:00Z"
+    "priceChangedAt": "2026-11-13T10:00:00Z",
+    "gone": {
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "ma-brockton-25-ettrick-st",
@@ -21300,7 +21310,7 @@ window.SEED_LISTINGS = [
     "miles": 43,
     "type": "Single-family",
     "units": 1,
-    "price": 469000,
+    "price": 460000,
     "rent": 3075,
     "url": "https://www.redfin.com/MA/Brockton/47-Mercedes-Rd-02301/home/16323776",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
@@ -21308,8 +21318,8 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1404,
     "yearBuilt": 1956,
-    "priceWas": 475000,
-    "priceChangedAt": "2026-11-30T10:00:00Z"
+    "priceWas": 469000,
+    "priceChangedAt": "2026-12-14T10:00:00Z"
   },
   {
     "id": "ma-brockton-19-anawan-st",
@@ -22621,7 +22631,7 @@ window.SEED_LISTINGS = [
     "miles": 43,
     "type": "Single-family",
     "units": 1,
-    "price": 468999,
+    "price": 449000,
     "rent": 3075,
     "url": "https://www.redfin.com/MA/Brockton/11-Rodwell-St-02302/home/16328499",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
@@ -22629,8 +22639,8 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-10T10:00:00Z",
     "sqft": 1056,
     "yearBuilt": 1960,
-    "priceWas": 469000,
-    "priceChangedAt": "2026-11-13T10:00:00Z"
+    "priceWas": 468999,
+    "priceChangedAt": "2026-12-14T10:00:00Z"
   },
   {
     "id": "ma-lowell-120-foster-st",
@@ -24980,7 +24990,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1960,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Lynn average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-18",
-    "addedAt": "2026-11-18T10:00:00Z"
+    "addedAt": "2026-11-18T10:00:00Z",
+    "gone": {
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "nh-manchester-65-porter-st",
@@ -25140,7 +25153,7 @@ window.SEED_LISTINGS = [
     "miles": 38,
     "type": "Single-family",
     "units": 1,
-    "price": 525000,
+    "price": 520000,
     "rent": 2475,
     "url": "https://www.redfin.com/MA/Worcester/17-Florida-Ave-01606/home/16645055",
     "sqft": 1866,
@@ -25148,8 +25161,8 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-18",
     "addedAt": "2026-11-18T10:00:00Z",
-    "priceWas": 529000,
-    "priceChangedAt": "2026-12-10T10:00:00Z"
+    "priceWas": 525000,
+    "priceChangedAt": "2026-12-14T10:00:00Z"
   },
   {
     "id": "nh-concord-93-s-state-st",
@@ -26733,7 +26746,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1920,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Leominster average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-26",
-    "addedAt": "2026-11-26T10:00:00Z"
+    "addedAt": "2026-11-26T10:00:00Z",
+    "gone": {
+      "date": "2026-12-14"
+    }
   },
   {
     "id": "ma-worcester-10-thorne-st",
@@ -29611,5 +29627,22 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Dover average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-12-13",
     "addedAt": "2026-12-13T10:00:00Z"
+  },
+  {
+    "id": "ma-brockton-33-thayer-st",
+    "address": "33 Thayer St",
+    "town": "Brockton",
+    "state": "MA",
+    "miles": 43,
+    "type": "Single-family",
+    "units": 1,
+    "price": 350000,
+    "rent": 3075,
+    "url": "https://www.redfin.com/MA/Brockton/33-Thayer-St-02302/home/16334261",
+    "sqft": 1331,
+    "yearBuilt": 1925,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-14",
+    "addedAt": "2026-12-14T10:00:00Z"
   }
 ];
