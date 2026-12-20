@@ -179,8 +179,9 @@ window.SEED_LISTINGS = [
     "notes": "Rent is an estimate from Zumper city averages by bedroom count (Oct 2, 2026), not actual leases. Get the rent roll before offering. 3BR + 4BR. Listing advertises a 3.125% assumable loan; assumption usually requires owner occupancy, so confirm.",
     "source": "Redfin, pulled 2026-10-02",
     "addedAt": "2026-10-03T01:20:00Z",
-    "gone": {
-      "date": "2026-10-28"
+    "sold": {
+      "date": "2026-12-18",
+      "price": 535000
     }
   },
   {
@@ -1957,15 +1958,15 @@ window.SEED_LISTINGS = [
     "miles": 26,
     "type": "Three-family",
     "units": 3,
-    "price": 549900,
+    "price": 554900,
     "rent": 5250,
     "url": "https://www.redfin.com/MA/Fitchburg/21-23-Omena-Pl-01420/home/196612050",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Zumper Fitchburg averages, assuming 6 bedrooms split as 2BR + 2BR + 2BR. Taxes and insurance are estimated. Unit count (3) is inferred from 6 beds and 3 baths; the listing page did not show it.",
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-10-02",
     "addedAt": "2026-10-03T02:45:00Z",
-    "priceWas": 559999,
-    "priceChangedAt": "2026-11-20T10:00:00Z",
+    "priceWas": 549900,
+    "priceChangedAt": "2026-12-20T10:00:00Z",
     "sqft": 3447,
     "yearBuilt": 1915
   },
@@ -4955,7 +4956,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-10-02",
     "addedAt": "2026-10-03T02:45:00Z",
     "sqft": 2734,
-    "yearBuilt": 1912
+    "yearBuilt": 1912,
+    "gone": {
+      "date": "2026-12-20"
+    }
   },
   {
     "id": "nh-manchester-32-mitchell-st",
@@ -10091,7 +10095,11 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Methuen averages, assuming 6 bedrooms split as 2BR + 2BR + 2BR. Taxes and insurance are estimated. Unit count (3) is inferred from 6 beds and 4 baths; the listing page did not show it.",
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-10-21",
-    "addedAt": "2026-10-21T10:00:00Z"
+    "addedAt": "2026-10-21T10:00:00Z",
+    "sold": {
+      "date": "2026-12-10",
+      "price": 820000
+    }
   },
   {
     "id": "ma-lawrence-116-118-dawes-st",
@@ -11447,7 +11455,7 @@ window.SEED_LISTINGS = [
     "miles": 38,
     "type": "Three-family",
     "units": 3,
-    "price": 598800,
+    "price": 525000,
     "rent": 6750,
     "url": "https://www.redfin.com/MA/Worcester/6-Lucian-St-01603/home/16650893",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Worcester averages, assuming 9 bedrooms split as 3BR + 3BR + 3BR. Taxes and insurance are estimated. Unit count (3) is inferred from 9 beds and 3 baths; the listing page did not show it.",
@@ -11456,8 +11464,8 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-01T10:00:00Z",
     "sqft": 4368,
     "yearBuilt": 1920,
-    "priceWas": 677600,
-    "priceChangedAt": "2026-12-07T10:00:00Z"
+    "priceWas": 598800,
+    "priceChangedAt": "2026-12-20T10:00:00Z"
   },
   {
     "id": "ma-fitchburg-30-34-pleasant-st",
@@ -11982,7 +11990,7 @@ window.SEED_LISTINGS = [
     "miles": 38,
     "type": "Three-family",
     "units": 3,
-    "price": 442700,
+    "price": 399000,
     "rent": 6000,
     "url": "https://www.redfin.com/MA/Worcester/27-Cambridge-St-01603/home/16649951",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Worcester averages, assuming 6 bedrooms split as 2BR + 2BR + 2BR. Taxes and insurance are estimated. Unit count (3) is inferred from 6 beds and 3 baths; the listing page did not show it.",
@@ -11991,8 +11999,8 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-05T10:00:00Z",
     "sqft": 2845,
     "yearBuilt": 1890,
-    "priceWas": 478800,
-    "priceChangedAt": "2026-12-07T10:00:00Z"
+    "priceWas": 442700,
+    "priceChangedAt": "2026-12-20T10:00:00Z"
   },
   {
     "id": "ma-worcester-3-ives-st",
@@ -15700,7 +15708,10 @@ window.SEED_LISTINGS = [
     "sqft": 2006,
     "yearBuilt": 1966,
     "priceWas": 515000,
-    "priceChangedAt": "2026-11-28T10:00:00Z"
+    "priceChangedAt": "2026-11-28T10:00:00Z",
+    "gone": {
+      "date": "2026-12-20"
+    }
   },
   {
     "id": "nh-manchester-17-desaulnier-st",
@@ -16199,8 +16210,9 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1920,
     "priceWas": 409500,
     "priceChangedAt": "2026-11-12T10:00:00Z",
-    "gone": {
-      "date": "2026-12-03"
+    "sold": {
+      "date": "2026-12-18",
+      "price": 419000
     }
   },
   {
@@ -19445,8 +19457,9 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1092,
     "yearBuilt": 1919,
-    "gone": {
-      "date": "2026-12-02"
+    "sold": {
+      "date": "2026-12-18",
+      "price": 436500
     }
   },
   {
@@ -21180,8 +21193,9 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1225,
     "yearBuilt": 1960,
-    "gone": {
-      "date": "2026-12-04"
+    "sold": {
+      "date": "2026-12-07",
+      "price": 385000
     }
   },
   {
@@ -22256,8 +22270,9 @@ window.SEED_LISTINGS = [
     "priceChangedAt": "2026-11-10T10:00:00Z",
     "sqft": 1230,
     "yearBuilt": 1906,
-    "gone": {
-      "date": "2026-12-01"
+    "sold": {
+      "date": "2026-12-17",
+      "price": 309000
     }
   },
   {
@@ -22631,8 +22646,9 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-09T10:00:00Z",
     "sqft": 1224,
     "yearBuilt": 1984,
-    "gone": {
-      "date": "2026-11-28"
+    "sold": {
+      "date": "2026-12-18",
+      "price": 490000
     }
   },
   {
@@ -22763,7 +22779,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-10",
     "addedAt": "2026-11-10T10:00:00Z",
     "sqft": 1684,
-    "yearBuilt": 2014
+    "yearBuilt": 2014,
+    "gone": {
+      "date": "2026-12-20"
+    }
   },
   {
     "id": "ma-worcester-34-forsberg-st",
@@ -22864,7 +22883,10 @@ window.SEED_LISTINGS = [
     "sqft": 1278,
     "yearBuilt": 1963,
     "priceWas": 489900,
-    "priceChangedAt": "2026-11-25T10:00:00Z"
+    "priceChangedAt": "2026-11-25T10:00:00Z",
+    "gone": {
+      "date": "2026-12-20"
+    }
   },
   {
     "id": "ma-brockton-11-rodwell-st",
@@ -23848,7 +23870,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1920,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-12",
-    "addedAt": "2026-11-12T10:00:00Z"
+    "addedAt": "2026-11-12T10:00:00Z",
+    "gone": {
+      "date": "2026-12-20"
+    }
   },
   {
     "id": "nh-concord-35-summer-st",
@@ -24834,8 +24859,9 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Fitchburg average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-14",
     "addedAt": "2026-11-14T10:00:00Z",
-    "gone": {
-      "date": "2026-12-05"
+    "sold": {
+      "date": "2026-12-18",
+      "price": 544900
     }
   },
   {
@@ -27244,7 +27270,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1950,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Leominster average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-28",
-    "addedAt": "2026-11-28T10:00:00Z"
+    "addedAt": "2026-11-28T10:00:00Z",
+    "gone": {
+      "date": "2026-12-20"
+    }
   },
   {
     "id": "ma-worcester-2-stone-st",
@@ -30985,5 +31014,109 @@ window.SEED_LISTINGS = [
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-12-19",
     "addedAt": "2026-12-19T10:00:00Z"
+  },
+  {
+    "id": "nh-nashua-49-bridge-st",
+    "address": "49 Bridge St",
+    "town": "Nashua",
+    "state": "NH",
+    "miles": 11,
+    "type": "Two-family",
+    "units": 2,
+    "price": 475000,
+    "rent": 5825,
+    "url": "https://www.redfin.com/NH/Nashua/49-Bridge-St-03060/home/88088555",
+    "sqft": 1854,
+    "yearBuilt": 1890,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Nashua averages, assuming 7 bedrooms split as 4BR + 3BR. Taxes and insurance are estimated. Unit count (2) is inferred from 7 beds and 2 baths; the listing page did not show it.",
+    "unitsInferred": true,
+    "source": "Redfin, pulled 2026-12-20",
+    "addedAt": "2026-12-20T10:00:00Z"
+  },
+  {
+    "id": "nh-nashua-48-central-st",
+    "address": "48 Central St",
+    "town": "Nashua",
+    "state": "NH",
+    "miles": 11,
+    "type": "Two-family",
+    "units": 2,
+    "price": 475000,
+    "rent": 4600,
+    "url": "https://www.redfin.com/NH/Nashua/48-Central-St-03060/home/88094987",
+    "sqft": 1963,
+    "yearBuilt": 1930,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Nashua averages, assuming 4 bedrooms split as 2BR + 2BR. Taxes and insurance are estimated. Unit count (2) is inferred from 4 beds and 2 baths; the listing page did not show it.",
+    "unitsInferred": true,
+    "source": "Redfin, pulled 2026-12-20",
+    "addedAt": "2026-12-20T10:00:00Z"
+  },
+  {
+    "id": "nh-nashua-40-gilman-st",
+    "address": "40 Gilman St",
+    "town": "Nashua",
+    "state": "NH",
+    "miles": 11,
+    "type": "Single-family",
+    "units": 1,
+    "price": 399900,
+    "rent": 2525,
+    "url": "https://www.redfin.com/NH/Nashua/40-Gilman-St-03060/home/88087704",
+    "sqft": 896,
+    "yearBuilt": 1951,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Nashua average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-20",
+    "addedAt": "2026-12-20T10:00:00Z"
+  },
+  {
+    "id": "ma-fitchburg-292-boutelle-st",
+    "address": "292 Boutelle St",
+    "town": "Fitchburg",
+    "state": "MA",
+    "miles": 26,
+    "type": "Single-family",
+    "units": 1,
+    "price": 225000,
+    "rent": 1925,
+    "url": "https://www.redfin.com/MA/Fitchburg/292-Boutelle-St-01420/home/16500881",
+    "sqft": 1096,
+    "yearBuilt": 1929,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Fitchburg average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-20",
+    "addedAt": "2026-12-20T10:00:00Z"
+  },
+  {
+    "id": "ma-brockton-71-elmwood-ave",
+    "address": "71 Elmwood Ave",
+    "town": "Brockton",
+    "state": "MA",
+    "miles": 43,
+    "type": "Single-family",
+    "units": 1,
+    "price": 375000,
+    "rent": 2375,
+    "url": "https://www.redfin.com/MA/Brockton/71-Elmwood-Ave-02301/home/16328810",
+    "sqft": 680,
+    "yearBuilt": 1925,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-20",
+    "addedAt": "2026-12-20T10:00:00Z"
+  },
+  {
+    "id": "ma-brockton-186-copeland-st",
+    "address": "186 Copeland St",
+    "town": "Brockton",
+    "state": "MA",
+    "miles": 43,
+    "type": "Single-family",
+    "units": 1,
+    "price": 444900,
+    "rent": 3075,
+    "url": "https://www.redfin.com/MA/Brockton/186-Copeland-St-02301/home/16317837",
+    "sqft": 2432,
+    "yearBuilt": 1920,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-20",
+    "addedAt": "2026-12-20T10:00:00Z"
   }
 ];
