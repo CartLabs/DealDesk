@@ -4866,7 +4866,10 @@ window.SEED_LISTINGS = [
     "priceWas": 555000,
     "priceChangedAt": "2026-12-01T10:00:00Z",
     "sqft": 2832,
-    "yearBuilt": 1910
+    "yearBuilt": 1910,
+    "gone": {
+      "date": "2026-12-21"
+    }
   },
   {
     "id": "nh-manchester-83-sagamore-st",
@@ -8685,8 +8688,9 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-10-14T10:00:00Z",
     "priceWas": 599000,
     "priceChangedAt": "2026-10-19T10:00:00Z",
-    "gone": {
-      "date": "2026-11-05"
+    "sold": {
+      "date": "2026-12-18",
+      "price": 575000
     }
   },
   {
@@ -15215,8 +15219,9 @@ window.SEED_LISTINGS = [
     "priceChangedAt": "2026-11-10T10:00:00Z",
     "sqft": 2049,
     "yearBuilt": 1995,
-    "gone": {
-      "date": "2026-11-29"
+    "sold": {
+      "date": "2026-12-18",
+      "price": 500000
     }
   },
   {
@@ -18829,7 +18834,10 @@ window.SEED_LISTINGS = [
     "sqft": 1364,
     "yearBuilt": 1939,
     "priceWas": 399900,
-    "priceChangedAt": "2026-11-25T10:00:00Z"
+    "priceChangedAt": "2026-11-25T10:00:00Z",
+    "gone": {
+      "date": "2026-12-21"
+    }
   },
   {
     "id": "ma-worcester-42-marlboro-st",
@@ -18924,7 +18932,10 @@ window.SEED_LISTINGS = [
     "sqft": 1615,
     "yearBuilt": 1920,
     "priceWas": 409900,
-    "priceChangedAt": "2026-11-21T10:00:00Z"
+    "priceChangedAt": "2026-11-21T10:00:00Z",
+    "gone": {
+      "date": "2026-12-21"
+    }
   },
   {
     "id": "ma-worcester-67-everard-st",
@@ -19418,8 +19429,9 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1743,
     "yearBuilt": 1939,
-    "gone": {
-      "date": "2026-11-28"
+    "sold": {
+      "date": "2026-12-17",
+      "price": 410000
     }
   },
   {
@@ -21328,7 +21340,10 @@ window.SEED_LISTINGS = [
     "sqft": 1179,
     "yearBuilt": 1925,
     "priceWas": 449000,
-    "priceChangedAt": "2026-11-21T10:00:00Z"
+    "priceChangedAt": "2026-11-21T10:00:00Z",
+    "gone": {
+      "date": "2026-12-21"
+    }
   },
   {
     "id": "ma-brockton-247-howard-st",
@@ -25353,7 +25368,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-18",
     "addedAt": "2026-11-18T10:00:00Z",
     "priceWas": 350000,
-    "priceChangedAt": "2026-11-25T10:00:00Z"
+    "priceChangedAt": "2026-11-25T10:00:00Z",
+    "gone": {
+      "date": "2026-12-21"
+    }
   },
   {
     "id": "ma-fitchburg-31-nashua-st",
@@ -26203,7 +26221,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1969,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-20",
-    "addedAt": "2026-11-20T10:00:00Z"
+    "addedAt": "2026-11-20T10:00:00Z",
+    "gone": {
+      "date": "2026-12-21"
+    }
   },
   {
     "id": "nh-dover-99-101-broadway",
@@ -27434,7 +27455,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1958,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Lawrence average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-30",
-    "addedAt": "2026-11-30T10:00:00Z"
+    "addedAt": "2026-11-30T10:00:00Z",
+    "gone": {
+      "date": "2026-12-21"
+    }
   },
   {
     "id": "ma-lowell-113-cabot-st",
@@ -28128,7 +28152,7 @@ window.SEED_LISTINGS = [
     "miles": 14,
     "type": "Single-family",
     "units": 1,
-    "price": 250000,
+    "price": 224500,
     "rent": 2750,
     "url": "https://www.redfin.com/MA/Haverhill/96-Keeley-St-01830/home/11304846",
     "sqft": 1032,
@@ -28136,8 +28160,8 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Haverhill average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-12-03",
     "addedAt": "2026-12-03T10:00:00Z",
-    "priceWas": 275000,
-    "priceChangedAt": "2026-12-13T10:00:00Z"
+    "priceWas": 250000,
+    "priceChangedAt": "2026-12-21T10:00:00Z"
   },
   {
     "id": "ma-lynn-13-robinson-st",
@@ -31118,5 +31142,73 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-12-20",
     "addedAt": "2026-12-20T10:00:00Z"
+  },
+  {
+    "id": "ma-haverhill-21-old-amesbury-line-rd",
+    "address": "21 Old Amesbury Line Rd",
+    "town": "Haverhill",
+    "state": "MA",
+    "miles": 14,
+    "type": "Single-family",
+    "units": 1,
+    "price": 445000,
+    "rent": 2750,
+    "url": "https://www.redfin.com/MA/Haverhill/21-Old-Amesbury-Line-Rd-01830/home/11305683",
+    "sqft": 952,
+    "yearBuilt": 1900,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Haverhill average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-21",
+    "addedAt": "2026-12-21T10:00:00Z"
+  },
+  {
+    "id": "nh-manchester-207-titus-ave",
+    "address": "207 Titus Ave",
+    "town": "Manchester",
+    "state": "NH",
+    "miles": 24,
+    "type": "Single-family",
+    "units": 1,
+    "price": 425000,
+    "rent": 2650,
+    "url": "https://www.redfin.com/NH/Manchester/207-Titus-Ave-03103/home/88250402",
+    "sqft": 1080,
+    "yearBuilt": 1950,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Manchester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-21",
+    "addedAt": "2026-12-21T10:00:00Z"
+  },
+  {
+    "id": "ma-fitchburg-41-saint-martin-st",
+    "address": "41 Saint Martin St",
+    "town": "Fitchburg",
+    "state": "MA",
+    "miles": 26,
+    "type": "Single-family",
+    "units": 1,
+    "price": 339900,
+    "rent": 1925,
+    "url": "https://www.redfin.com/MA/Fitchburg/41-Saint-Martin-St-01420/home/16496675",
+    "sqft": 1300,
+    "yearBuilt": 1950,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Fitchburg average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-21",
+    "addedAt": "2026-12-21T10:00:00Z"
+  },
+  {
+    "id": "ma-worcester-6-old-english-rd",
+    "address": "6 Old English Rd",
+    "town": "Worcester",
+    "state": "MA",
+    "miles": 38,
+    "type": "Single-family",
+    "units": 1,
+    "price": 529900,
+    "rent": 2475,
+    "url": "https://www.redfin.com/MA/Worcester/6-Old-English-Rd-01609/home/16642895",
+    "sqft": 3112,
+    "yearBuilt": 1953,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-21",
+    "addedAt": "2026-12-21T10:00:00Z"
   }
 ];
