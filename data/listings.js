@@ -2465,15 +2465,15 @@ window.SEED_LISTINGS = [
     "miles": 23,
     "type": "Two-family",
     "units": 2,
-    "price": 550000,
+    "price": 540000,
     "rent": 4000,
     "url": "https://www.redfin.com/MA/Lynn/35-Ridgeway-St-01902/home/11577280",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Zumper Lynn averages, assuming 2 bedrooms split as 1BR + 1BR. Taxes and insurance are estimated. Unit count (2) is inferred from 2 beds and 3 baths; the listing page did not show it.",
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-10-02",
     "addedAt": "2026-10-03T02:45:00Z",
-    "priceWas": 572000,
-    "priceChangedAt": "2026-11-12T10:00:00Z",
+    "priceWas": 550000,
+    "priceChangedAt": "2026-12-23T10:00:00Z",
     "sqft": 1916,
     "yearBuilt": 1915
   },
@@ -2998,15 +2998,17 @@ window.SEED_LISTINGS = [
     "miles": 43,
     "type": "Two-family",
     "units": 2,
-    "price": 719900,
+    "price": 699900,
     "rent": 4300,
     "url": "https://www.redfin.com/MA/Brockton/461-Montello-St-02301/home/16321666",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Zumper Brockton averages, assuming 4 bedrooms split as 2BR + 2BR. Taxes and insurance are estimated. Unit count (2) is inferred from 4 beds and 3 baths; the listing page did not show it.",
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-10-02",
     "addedAt": "2026-10-03T02:45:00Z",
-    "priceWas": 749900,
-    "priceChangedAt": "2026-10-28T10:00:00Z"
+    "priceWas": 719900,
+    "priceChangedAt": "2026-12-23T10:00:00Z",
+    "sqft": 2805,
+    "yearBuilt": 1901
   },
   {
     "id": "ma-brockton-101-prospect-st",
@@ -5761,7 +5763,11 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-10-07",
     "addedAt": "2026-10-07T10:55:37.577Z",
     "priceWas": 950000,
-    "priceChangedAt": "2026-11-06T10:00:00Z"
+    "priceChangedAt": "2026-11-06T10:00:00Z",
+    "sold": {
+      "date": "2026-12-21",
+      "price": 890000
+    }
   },
   {
     "id": "ma-lynn-49-camden-st",
@@ -11242,8 +11248,9 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-10-29T10:00:00Z",
     "sqft": 2324,
     "yearBuilt": 1900,
-    "gone": {
-      "date": "2026-12-08"
+    "sold": {
+      "date": "2026-12-21",
+      "price": 610000
     }
   },
   {
@@ -11440,7 +11447,11 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Lynn averages, assuming 9 bedrooms split as 3BR + 3BR + 3BR. Taxes and insurance are estimated. Unit count (3) is inferred from 9 beds and 3 baths; the listing page did not show it.",
     "unitsInferred": true,
     "source": "Redfin, pulled 2026-11-01",
-    "addedAt": "2026-11-01T10:00:00Z"
+    "addedAt": "2026-11-01T10:00:00Z",
+    "sold": {
+      "date": "2026-12-21",
+      "price": 885000
+    }
   },
   {
     "id": "ma-worcester-56-everard-st",
@@ -11848,8 +11859,9 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-05T10:00:00Z",
     "sqft": 2580,
     "yearBuilt": 1964,
-    "gone": {
-      "date": "2026-12-01"
+    "sold": {
+      "date": "2026-12-22",
+      "price": 615000
     }
   },
   {
@@ -12456,8 +12468,9 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1900,
     "priceWas": 475000,
     "priceChangedAt": "2026-11-20T10:00:00Z",
-    "gone": {
-      "date": "2026-12-10"
+    "sold": {
+      "date": "2026-12-22",
+      "price": 440000
     }
   },
   {
@@ -13263,8 +13276,9 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1962,
     "priceWas": 510000,
     "priceChangedAt": "2026-11-18T10:00:00Z",
-    "gone": {
-      "date": "2026-12-07"
+    "sold": {
+      "date": "2026-12-22",
+      "price": 495000
     }
   },
   {
@@ -13856,8 +13870,9 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 2611,
     "yearBuilt": 1912,
-    "gone": {
-      "date": "2026-12-01"
+    "sold": {
+      "date": "2026-12-22",
+      "price": 500000
     }
   },
   {
@@ -13905,7 +13920,7 @@ window.SEED_LISTINGS = [
     "miles": 14,
     "type": "Single-family",
     "units": 1,
-    "price": 349999,
+    "price": 329999,
     "rent": 2300,
     "url": "https://www.redfin.com/MA/Haverhill/27-Marshland-St-01830/home/11323215",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Haverhill average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
@@ -13913,8 +13928,8 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 882,
     "yearBuilt": 1900,
-    "priceWas": 379999,
-    "priceChangedAt": "2026-12-16T10:00:00Z"
+    "priceWas": 349999,
+    "priceChangedAt": "2026-12-23T10:00:00Z"
   },
   {
     "id": "ma-haverhill-176-brickett-hill-cir-176",
@@ -13987,8 +14002,9 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1740,
     "yearBuilt": 1945,
-    "gone": {
-      "date": "2026-11-27"
+    "sold": {
+      "date": "2026-12-22",
+      "price": 430000
     }
   },
   {
@@ -14266,8 +14282,9 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1946,
     "priceWas": 500000,
     "priceChangedAt": "2026-11-13T10:00:00Z",
-    "gone": {
-      "date": "2026-12-02"
+    "sold": {
+      "date": "2026-12-22",
+      "price": 491000
     }
   },
   {
@@ -14345,8 +14362,9 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1971,
     "priceWas": 550000,
     "priceChangedAt": "2026-11-13T10:00:00Z",
-    "gone": {
-      "date": "2026-12-03"
+    "sold": {
+      "date": "2026-12-21",
+      "price": 518000
     }
   },
   {
@@ -14816,14 +14834,16 @@ window.SEED_LISTINGS = [
     "miles": 23,
     "type": "Single-family",
     "units": 1,
-    "price": 519900,
+    "price": 499000,
     "rent": 2650,
     "url": "https://www.redfin.com/MA/Lynn/12-Boston-St-01904/home/11546491",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Lynn average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1211,
-    "yearBuilt": 1900
+    "yearBuilt": 1900,
+    "priceWas": 519900,
+    "priceChangedAt": "2026-12-23T10:00:00Z"
   },
   {
     "id": "ma-lynn-18-melvin-ave",
@@ -19163,9 +19183,7 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1911,
     "priceWas": 375000,
     "priceChangedAt": "2026-11-18T10:00:00Z",
-    "gone": {
-      "date": "2026-12-13"
-    }
+    "relistedAt": "2026-12-23T10:00:00Z"
   },
   {
     "id": "ma-worcester-99-clover-st",
@@ -20845,8 +20863,9 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1900,
     "priceWas": 424900,
     "priceChangedAt": "2026-11-29T10:00:00Z",
-    "gone": {
-      "date": "2026-12-15"
+    "sold": {
+      "date": "2026-12-22",
+      "price": 415000
     }
   },
   {
@@ -20945,8 +20964,9 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1428,
     "yearBuilt": 1964,
-    "gone": {
-      "date": "2026-12-15"
+    "sold": {
+      "date": "2026-12-22",
+      "price": 370000
     }
   },
   {
@@ -22393,8 +22413,9 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1989,
     "priceWas": 450000,
     "priceChangedAt": "2026-11-13T10:00:00Z",
-    "gone": {
-      "date": "2026-12-02"
+    "sold": {
+      "date": "2026-12-18",
+      "price": 435000
     }
   },
   {
@@ -23007,8 +23028,9 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Lowell average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-12",
     "addedAt": "2026-11-12T10:00:00Z",
-    "gone": {
-      "date": "2026-12-03"
+    "sold": {
+      "date": "2026-12-21",
+      "price": 435000
     }
   },
   {
@@ -23325,8 +23347,9 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Merrimack average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-12",
     "addedAt": "2026-11-12T10:00:00Z",
-    "gone": {
-      "date": "2026-12-05"
+    "sold": {
+      "date": "2026-12-22",
+      "price": 514000
     }
   },
   {
@@ -23780,8 +23803,9 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-12",
     "addedAt": "2026-11-12T10:00:00Z",
-    "gone": {
-      "date": "2026-12-02"
+    "sold": {
+      "date": "2026-12-22",
+      "price": 450000
     }
   },
   {
@@ -24130,8 +24154,9 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Haverhill average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-13",
     "addedAt": "2026-11-13T10:00:00Z",
-    "gone": {
-      "date": "2026-12-03"
+    "sold": {
+      "date": "2026-12-17",
+      "price": 470000
     }
   },
   {
@@ -24827,8 +24852,9 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Manchester average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-14",
     "addedAt": "2026-11-14T10:00:00Z",
-    "gone": {
-      "date": "2026-12-03"
+    "sold": {
+      "date": "2026-12-22",
+      "price": 565000
     }
   },
   {
@@ -25289,8 +25315,9 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Concord average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-17",
     "addedAt": "2026-11-17T10:00:00Z",
-    "gone": {
-      "date": "2026-12-07"
+    "sold": {
+      "date": "2026-12-18",
+      "price": 445000
     }
   },
   {
@@ -27699,14 +27726,16 @@ window.SEED_LISTINGS = [
     "miles": 11,
     "type": "Single-family",
     "units": 1,
-    "price": 345000,
+    "price": 250000,
     "rent": 2925,
     "url": "https://www.redfin.com/NH/Nashua/122-Ledge-St-03060/home/88097031",
     "sqft": 1654,
     "yearBuilt": 1923,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Nashua average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-12-02",
-    "addedAt": "2026-12-02T10:00:00Z"
+    "addedAt": "2026-12-02T10:00:00Z",
+    "priceWas": 345000,
+    "priceChangedAt": "2026-12-23T10:00:00Z"
   },
   {
     "id": "ma-haverhill-43-1-2-6th-ave",
@@ -29085,7 +29114,7 @@ window.SEED_LISTINGS = [
     "miles": 11,
     "type": "Single-family",
     "units": 1,
-    "price": 529900,
+    "price": 510000,
     "rent": 3500,
     "url": "https://www.redfin.com/NH/Nashua/45-Hunt-St-03060/home/88091949",
     "sqft": 1792,
@@ -29093,8 +29122,8 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Nashua average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-12-10",
     "addedAt": "2026-12-10T10:00:00Z",
-    "priceWas": 539900,
-    "priceChangedAt": "2026-12-16T10:00:00Z"
+    "priceWas": 529900,
+    "priceChangedAt": "2026-12-23T10:00:00Z"
   },
   {
     "id": "nh-nashua-25-indiana-dr",
@@ -29234,7 +29263,11 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1906,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Manchester average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-12-10",
-    "addedAt": "2026-12-10T10:00:00Z"
+    "addedAt": "2026-12-10T10:00:00Z",
+    "sold": {
+      "date": "2026-12-22",
+      "price": 300000
+    }
   },
   {
     "id": "nh-manchester-505-riverdale-ave",
@@ -31379,5 +31412,57 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Worcester average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-12-22",
     "addedAt": "2026-12-22T10:00:00Z"
+  },
+  {
+    "id": "ma-fitchburg-99-heywood-st",
+    "address": "99 Heywood St",
+    "town": "Fitchburg",
+    "state": "MA",
+    "miles": 26,
+    "type": "Two-family",
+    "units": 2,
+    "price": 125000,
+    "rent": 3500,
+    "url": "https://www.redfin.com/MA/Fitchburg/99-Heywood-St-01420/home/16498859",
+    "sqft": 1798,
+    "yearBuilt": 1900,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Fitchburg averages, assuming 4 bedrooms split as 2BR + 2BR. Taxes and insurance are estimated. Unit count (2) is inferred from 4 beds and 2 baths; the listing page did not show it.",
+    "unitsInferred": true,
+    "source": "Redfin, pulled 2026-12-23",
+    "addedAt": "2026-12-23T10:00:00Z"
+  },
+  {
+    "id": "ma-brockton-104-snell-ave",
+    "address": "104 Snell Ave",
+    "town": "Brockton",
+    "state": "MA",
+    "miles": 43,
+    "type": "Single-family",
+    "units": 1,
+    "price": 439900,
+    "rent": 3075,
+    "url": "https://www.redfin.com/MA/Brockton/104-Snell-Ave-02302/home/16320400",
+    "sqft": 875,
+    "yearBuilt": 1957,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 3-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-23",
+    "addedAt": "2026-12-23T10:00:00Z"
+  },
+  {
+    "id": "ma-brockton-252-fairview-ave",
+    "address": "252 Fairview Ave",
+    "town": "Brockton",
+    "state": "MA",
+    "miles": 43,
+    "type": "Single-family",
+    "units": 1,
+    "price": 459000,
+    "rent": 2375,
+    "url": "https://www.redfin.com/MA/Brockton/252-Fairview-Ave-02301/home/16334745",
+    "sqft": 1303,
+    "yearBuilt": 1947,
+    "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
+    "source": "Redfin, pulled 2026-12-23",
+    "addedAt": "2026-12-23T10:00:00Z"
   }
 ];
