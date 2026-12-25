@@ -8850,7 +8850,10 @@ window.SEED_LISTINGS = [
     "priceWas": 460000,
     "priceChangedAt": "2026-10-21T10:00:00Z",
     "sqft": 1252,
-    "yearBuilt": 1898
+    "yearBuilt": 1898,
+    "gone": {
+      "date": "2026-12-25"
+    }
   },
   {
     "id": "ma-worcester-225-fairmont-ave",
@@ -10460,7 +10463,7 @@ window.SEED_LISTINGS = [
     "miles": 11,
     "type": "Two-family",
     "units": 2,
-    "price": 420000,
+    "price": 405000,
     "rent": 4600,
     "url": "https://www.redfin.com/NH/Nashua/7-1-2-Martin-St-03064/home/206630078",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate from Nashua averages, assuming 4 bedrooms split as 2BR + 2BR. Taxes and insurance are estimated. Unit count (2) is inferred from 4 beds and 2 baths; the listing page did not show it.",
@@ -10468,7 +10471,9 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-10-22",
     "addedAt": "2026-10-22T10:00:00Z",
     "sqft": 2170,
-    "yearBuilt": 1900
+    "yearBuilt": 1900,
+    "priceWas": 420000,
+    "priceChangedAt": "2026-12-25T10:00:00Z"
   },
   {
     "id": "nh-derry-15-juniper-rd",
@@ -13263,8 +13268,9 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 2064,
     "yearBuilt": 1975,
-    "gone": {
-      "date": "2026-12-02"
+    "sold": {
+      "date": "2026-12-22",
+      "price": 515000
     }
   },
   {
@@ -16779,8 +16785,9 @@ window.SEED_LISTINGS = [
     "yearBuilt": 2019,
     "priceWas": 550000,
     "priceChangedAt": "2026-11-24T10:00:00Z",
-    "gone": {
-      "date": "2026-12-13"
+    "sold": {
+      "date": "2026-12-23",
+      "price": 500000
     }
   },
   {
@@ -18997,8 +19004,9 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1876,
     "yearBuilt": 1928,
-    "gone": {
-      "date": "2026-12-10"
+    "sold": {
+      "date": "2026-12-24",
+      "price": 487000
     }
   },
   {
@@ -19323,7 +19331,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1584,
-    "yearBuilt": 2004
+    "yearBuilt": 2004,
+    "gone": {
+      "date": "2026-12-25"
+    }
   },
   {
     "id": "ma-worcester-65-carter-rd",
@@ -21241,7 +21252,7 @@ window.SEED_LISTINGS = [
     "miles": 43,
     "type": "Single-family",
     "units": 1,
-    "price": 515000,
+    "price": 505000,
     "rent": 3700,
     "url": "https://www.redfin.com/MA/Brockton/90-George-St-02302/home/14804828",
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
@@ -21249,8 +21260,8 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1374,
     "yearBuilt": 1992,
-    "priceWas": 530000,
-    "priceChangedAt": "2026-12-03T10:00:00Z"
+    "priceWas": 515000,
+    "priceChangedAt": "2026-12-25T10:00:00Z"
   },
   {
     "id": "ma-brockton-142-short-st",
@@ -25535,8 +25546,9 @@ window.SEED_LISTINGS = [
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Manchester average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-11-18",
     "addedAt": "2026-11-18T10:00:00Z",
-    "gone": {
-      "date": "2026-12-10"
+    "sold": {
+      "date": "2026-12-22",
+      "price": 400000
     }
   },
   {
