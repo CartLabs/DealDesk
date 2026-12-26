@@ -6249,7 +6249,10 @@ window.SEED_LISTINGS = [
     "sqft": 3000,
     "yearBuilt": 1910,
     "priceWas": 599000,
-    "priceChangedAt": "2026-11-12T10:00:00Z"
+    "priceChangedAt": "2026-11-12T10:00:00Z",
+    "gone": {
+      "date": "2026-12-26"
+    }
   },
   {
     "id": "ma-worcester-51-randall-st",
@@ -8651,7 +8654,10 @@ window.SEED_LISTINGS = [
     "sqft": 2040,
     "yearBuilt": 1900,
     "priceWas": 405000,
-    "priceChangedAt": "2026-11-16T10:00:00Z"
+    "priceChangedAt": "2026-11-16T10:00:00Z",
+    "gone": {
+      "date": "2026-12-26"
+    }
   },
   {
     "id": "ma-fitchburg-99-milk-st",
@@ -9909,8 +9915,9 @@ window.SEED_LISTINGS = [
     "addedAt": "2026-10-16T10:00:00Z",
     "sqft": 1597,
     "yearBuilt": 1925,
-    "gone": {
-      "date": "2026-12-03"
+    "sold": {
+      "date": "2026-12-24",
+      "price": 650000
     }
   },
   {
@@ -12909,7 +12916,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1170,
-    "yearBuilt": 1928
+    "yearBuilt": 1928,
+    "gone": {
+      "date": "2026-12-26"
+    }
   },
   {
     "id": "ma-methuen-192-tyler-st",
@@ -13212,7 +13222,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 640,
-    "yearBuilt": 1935
+    "yearBuilt": 1935,
+    "gone": {
+      "date": "2026-12-26"
+    }
   },
   {
     "id": "ma-lawrence-87-abbott-st",
@@ -13356,7 +13369,10 @@ window.SEED_LISTINGS = [
     "sqft": 1240,
     "yearBuilt": 1954,
     "priceWas": 540000,
-    "priceChangedAt": "2026-11-24T10:00:00Z"
+    "priceChangedAt": "2026-11-24T10:00:00Z",
+    "gone": {
+      "date": "2026-12-26"
+    }
   },
   {
     "id": "nh-nashua-77-marshall-st",
@@ -14304,7 +14320,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1681,
-    "yearBuilt": 1900
+    "yearBuilt": 1900,
+    "gone": {
+      "date": "2026-12-26"
+    }
   },
   {
     "id": "nh-derry-12-saint-charles-st",
@@ -15842,7 +15861,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1811,
-    "yearBuilt": 1930
+    "yearBuilt": 1930,
+    "gone": {
+      "date": "2026-12-26"
+    }
   },
   {
     "id": "nh-manchester-542-merrimack-st",
@@ -17756,7 +17778,10 @@ window.SEED_LISTINGS = [
     "sqft": 1221,
     "yearBuilt": 1890,
     "priceWas": 369900,
-    "priceChangedAt": "2026-11-25T10:00:00Z"
+    "priceChangedAt": "2026-11-25T10:00:00Z",
+    "gone": {
+      "date": "2026-12-26"
+    }
   },
   {
     "id": "ma-worcester-26-calumet-ave",
@@ -18653,7 +18678,10 @@ window.SEED_LISTINGS = [
     "sqft": 1171,
     "yearBuilt": 1950,
     "priceWas": 365000,
-    "priceChangedAt": "2026-11-30T10:00:00Z"
+    "priceChangedAt": "2026-11-30T10:00:00Z",
+    "gone": {
+      "date": "2026-12-26"
+    }
   },
   {
     "id": "ma-worcester-118-ararat-st",
@@ -19823,7 +19851,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1850,
-    "yearBuilt": 1985
+    "yearBuilt": 1985,
+    "gone": {
+      "date": "2026-12-26"
+    }
   },
   {
     "id": "ma-worcester-19-pocasset-ave",
@@ -21589,7 +21620,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-08",
     "addedAt": "2026-11-08T10:00:00Z",
     "sqft": 1462,
-    "yearBuilt": 1967
+    "yearBuilt": 1967,
+    "gone": {
+      "date": "2026-12-26"
+    }
   },
   {
     "id": "ma-brockton-46-otis-st",
@@ -22941,7 +22975,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-11-10",
     "addedAt": "2026-11-10T10:00:00Z",
     "sqft": 1296,
-    "yearBuilt": 2003
+    "yearBuilt": 2003,
+    "gone": {
+      "date": "2026-12-26"
+    }
   },
   {
     "id": "ma-worcester-29-buckley-rd",
@@ -28871,7 +28908,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1962,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Brockton average for a 4-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-12-04",
-    "addedAt": "2026-12-04T10:00:00Z"
+    "addedAt": "2026-12-04T10:00:00Z",
+    "gone": {
+      "date": "2026-12-26"
+    }
   },
   {
     "id": "ma-brockton-88-frankton-ave",
@@ -28924,7 +28964,10 @@ window.SEED_LISTINGS = [
     "source": "Redfin, pulled 2026-12-04",
     "addedAt": "2026-12-04T10:00:00Z",
     "priceWas": 545000,
-    "priceChangedAt": "2026-12-07T10:00:00Z"
+    "priceChangedAt": "2026-12-07T10:00:00Z",
+    "gone": {
+      "date": "2026-12-26"
+    }
   },
   {
     "id": "nh-rochester-275-walnut-st",
@@ -29375,7 +29418,10 @@ window.SEED_LISTINGS = [
     "yearBuilt": 1900,
     "notes": "Light data: confirm on the listing before deciding. Rent is an estimate: the Lynn average for a 2-bedroom apartment plus 10% for a house. Taxes and insurance are estimated.",
     "source": "Redfin, pulled 2026-12-10",
-    "addedAt": "2026-12-10T10:00:00Z"
+    "addedAt": "2026-12-10T10:00:00Z",
+    "gone": {
+      "date": "2026-12-26"
+    }
   },
   {
     "id": "nh-manchester-708-maple-st",

@@ -1380,5 +1380,6 @@ window.SALE_COMPS = [
   {"id":"202278903","town":"Merrimack","state":"NH","kind":"house","price":490000,"sqft":1872,"date":"2026-12-23"},
   {"id":"88078340","town":"Nashua","state":"NH","kind":"house","price":700000,"sqft":2995,"date":"2026-12-23"},
   {"id":"96517716","town":"Manchester","state":"NH","kind":"house","price":715000,"sqft":2940,"date":"2026-12-23"},
+  {"id":"16320027","town":"Brockton","state":"MA","kind":"multi","price":650000,"sqft":1597,"date":"2026-12-24"},
   {"id":"16659382","town":"Worcester","state":"MA","kind":"house","price":487000,"sqft":1876,"date":"2026-12-24"}
 ];
